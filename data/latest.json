@@ -1,69 +1,85 @@
 {
-  "updatedAt": "2026-12-28 06:25 KST",
+  "updatedAt": "2026-12-28 08:28 KST",
   "fxRates": {
     "USD": {
-      "krwPerUnit": 1335.1135,
-      "label": "1 USD = 1,335.1원",
-      "decimals": 2
+      "code": "USD",
+      "name": "미국 달러",
+      "flag": "🇺🇸",
+      "unit": 1,
+      "krwPerUnit": 1333.29,
+      "delta": 0.0,
+      "deltaPct": 0.0
     },
     "JPY": {
-      "krwPerUnit": 8.2548,
-      "label": "100 JPY = 825.5원",
-      "decimals": 0
+      "code": "JPY",
+      "name": "일본 엔",
+      "flag": "🇯🇵",
+      "unit": 100,
+      "krwPerUnit": 8.2342,
+      "delta": -0.66,
+      "deltaPct": -0.08
     },
     "CNY": {
-      "krwPerUnit": 199.561,
-      "label": "1 CNY = 199.6원",
-      "decimals": 2
+      "code": "CNY",
+      "name": "중국 위안",
+      "flag": "🇨🇳",
+      "unit": 1,
+      "krwPerUnit": 198.8533,
+      "delta": -0.05,
+      "deltaPct": -0.03
     },
     "THB": {
-      "krwPerUnit": 39.3376,
-      "label": "1 THB = 39.3원",
-      "decimals": 2
+      "code": "THB",
+      "name": "태국 바트",
+      "flag": "🇹🇭",
+      "unit": 1,
+      "krwPerUnit": 39.3015,
+      "delta": -0.03,
+      "deltaPct": -0.07
     }
   },
   "news": [
     {
-      "id": "kr_auto",
+      "id": "kr1",
       "region": "kr",
       "flag": "🇰🇷",
       "regionLabel": "한국",
-      "date": "2026-12-28",
-      "title": "금감원, 4대 금융지주 은행장 인선 집중점검…농협금융은 제외",
-      "sourceName": "연합뉴스 경제 (韓)",
-      "sourceUrl": "https://www.yna.co.kr/view/AKR20261227034100002",
+      "date": "2026-12-24",
+      "title": "12월 소비심리 8개월 만에 최저…집값 전망 12p 급락",
+      "sourceName": "뉴데일리 · 조세일보",
+      "sourceUrl": "https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350300.html",
       "bullets": [
-        "금감원, 4대 금융지주 은행장 인선 집중점검…농협금융은 제외",
-        "연말특수 실종에…국내 기업 새해 첫달 경기전망 기대보다 우려",
-        "보기 힘들어진 4㎏ 아기…100명 중 2명도 안 돼"
+        "12월 소비자심리지수(CCSI)는 102.0으로 전월 대비 1.1p 하락하며 3개월 연속 둔화.",
+        "주택가격전망CSI가 106으로 12p 급락했고, 금리수준전망CSI는 128(+4p)로 상승.",
+        "향후 1년 기대인플레이션율은 2.7%(+0.1%p)로 반등하며 근원물가 부담 지속."
       ],
       "explain": {
-        "beginner": "한국 현지 최신 경제 소식입니다. 위 핵심 헤드라인을 확인하고 궁금한 점은 AI 튜터 탭에서 물어보세요.",
-        "basic": "연합뉴스 경제 (韓) RSS에서 자동 수집한 최신 기사 3건입니다. 금리·환율·수출 지표와 연결해 흐름을 읽어보세요.",
-        "inter": "원문 링크(연합뉴스 경제 (韓))에서 세부 지표와 시장 컨센서스를 확인하세요. 자동 수집 시각: 2026-12-28 06:25 KST"
+        "beginner": "집값이 오를 거라는 기대와 지갑을 열려는 마음이 동시에 줄었어요. 대출 이자 부담이 커지니까 사람들이 소비를 조심하는 중입니다.",
+        "basic": "대출금리 상승과 부동산 대책이 겹치며 주택가격 기대가 크게 꺾였습니다. 원/달러 환율은 1,334.1원 수준으로 연초(1,561원) 대비 강세지만 체감 물가 경계는 여전합니다.",
+        "inter": "근원물가 고착화로 1년 기대인플레이션(2.7%)이 반등한 상태에서 증시 변동성과 AI발 고용 우려(취업기회전망CSI 80)가 소비심리 둔화 요인으로 작용하고 있습니다."
       },
-      "tutorPrompt": "한국 최신 경제 뉴스 흐름을 쉽게 설명해 주세요."
+      "tutorPrompt": "한국 소비자심리지수(CCSI)가 102.0으로 떨어졌는데 왜 그런가요?"
     },
     {
-      "id": "us_auto",
+      "id": "us1",
       "region": "us",
       "flag": "🇺🇸",
       "regionLabel": "미국",
-      "date": "2026-12-28",
-      "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-      "sourceName": "CNBC Economy (美 현지)",
-      "sourceUrl": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "date": "2026-12-23",
+      "title": "美 성장률 4.3%·근원물가 3.4%…연준 1월 추가 인상 경계감",
+      "sourceName": "Charles Schwab · MarketPulse (美 현지)",
+      "sourceUrl": "https://www.schwab.com/learn/story/fomc-meeting",
       "bullets": [
-        "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-        "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-        "Japan’s megabanks are betting billions on India’s credit boom"
+        "연준(Fed)은 12월 FOMC에서 기준금리를 4.00~4.25%로 0.25%p 인상하고, 2027년 추가 긴축 가능성 시사.",
+        "3분기 실질 GDP 성장률 연율 4.3%, 11월 PCE 물가 3.8%로 경기·물가 압력 지속(실업률 4.0%).",
+        "연준 점도표상 2027년 말 기준금리 중간값은 4.6%로 상향되며 고금리 장기화 전망."
       ],
       "explain": {
-        "beginner": "미국 현지 최신 경제 소식입니다. 위 핵심 헤드라인을 확인하고 궁금한 점은 AI 튜터 탭에서 물어보세요.",
-        "basic": "CNBC Economy (美 현지) RSS에서 자동 수집한 최신 기사 3건입니다. 금리·환율·수출 지표와 연결해 흐름을 읽어보세요.",
-        "inter": "원문 링크(CNBC Economy (美 현지))에서 세부 지표와 시장 컨센서스를 확인하세요. 자동 수집 시각: 2026-12-28 06:25 KST"
+        "beginner": "미국 경제가 너무 뜨거워서 물가가 잘 안 잡히자 중앙은행(연준)이 이자를 올려 열기를 식히고 있어요. 다만 일반 소비자들은 슬슬 부담을 느끼기 시작했습니다.",
+        "basic": "미국의 고금리가 길어지면 달러 가치가 올라가고, 전 세계 돈의 흐름과 한국 금리·환율에도 직접적인 압박이 커집니다.",
+        "inter": "2027년 금리 경로를 두고 씨티(1분기 4.50% 정점 후 인하)와 다수 IB(연말 4.75% 유지)의 시각차가 커 글로벌 자산 변동성이 확대될 수 있습니다."
       },
-      "tutorPrompt": "미국 최신 경제 뉴스 흐름을 쉽게 설명해 주세요."
+      "tutorPrompt": "미국이 금리를 4.00~4.25%로 올리면 한국 경제에 어떤 영향이 있나요?"
     },
     {
       "id": "jp1",
@@ -134,287 +150,1107 @@
       "region": "kr",
       "flag": "🇰🇷",
       "regionLabel": "한국",
-      "category": "사회 · 국내",
-      "date": "2026-12-28",
-      "title": "세종과 충남 곳에 따라 가끔 눈…\"빙판길 주의\"",
-      "summary": "(대전=연합뉴스) 이재림 기자 = 월요일인 28일 세종과 충남 지역에서는 아침까지 곳에 따라 가끔 눈이 올 전망이다.",
-      "sourceName": "연합뉴스 (韓)",
-      "sourceUrl": "https://www.yna.co.kr/view/AKR20261228006500063"
+      "category": "정치 · 사법",
+      "date": "2026-12-27",
+      "title": "국회 탄핵소추단-대리인단, 첫 합동 간담회 개최",
+      "summary": "국회 탄핵소추단과 대리인단이 헌법재판소 변론준비기일을 앞두고 첫 합동 간담회를 열었습니다.",
+      "sourceName": "YTN",
+      "sourceUrl": "https://m.ytn.co.kr/newslist/news_list_date.php?date=2026-12-27"
     },
     {
       "region": "kr",
       "flag": "🇰🇷",
       "regionLabel": "한국",
-      "category": "사회 · 국내",
-      "date": "2026-12-28",
-      "title": "부산·울산 맑고 경남 내륙 가끔 눈…\"건조해 불조심\"",
-      "summary": "(부산=연합뉴스) 이영재 기자 = 월요일인 28일 부산·울산은 대체로 맑겠고, 경남은 구름이 많다가 저녁부터 맑아지겠다.",
-      "sourceName": "연합뉴스 (韓)",
-      "sourceUrl": "https://www.yna.co.kr/view/AKR20261228006200051"
+      "category": "기상 · 안전",
+      "date": "2026-12-27",
+      "title": "수도권 새벽까지 시간당 1~3cm 눈…출근길 빙판 주의",
+      "summary": "27일 오후부터 28일 아침까지 수도권·강원·충남서해안 2~7cm 적설이 예보돼 월요일 출근길 빙판길 주의가 당부됐습니다.",
+      "sourceName": "연합뉴스",
+      "sourceUrl": "https://www.yna.co.kr/view/AKR20261227049000530"
     },
     {
       "region": "kr",
       "flag": "🇰🇷",
       "regionLabel": "한국",
-      "category": "사회 · 국내",
-      "date": "2026-12-28",
-      "title": "충북 구름 많고 오전까지 비 또는 눈",
-      "summary": "(청주=연합뉴스) 박건영 기자 = 28일 충북은 가끔 구름 많고 오전까지 비 또는 눈이 내리는 곳이 있겠다.",
-      "sourceName": "연합뉴스 (韓)",
-      "sourceUrl": "https://www.yna.co.kr/view/AKR20261228006100064"
+      "category": "교육 · 집회",
+      "date": "2026-12-27",
+      "title": "전국 중고생 3,000여 명 국회 앞 '12·27 교복행진'",
+      "summary": "조희대 대법원장 탄핵소추에 반발하는 청소년들이 국회 앞에서 행진했으며, 탄핵 규탄 결의안 가결 대학은 23곳으로 늘었습니다.",
+      "sourceName": "조선일보",
+      "sourceUrl": "https://www.chosun.com/national/national_general/2026/12/27/ABG5R4ZZAZH23FK4N6NUJ27OHQ/"
     },
     {
       "region": "kr",
       "flag": "🇰🇷",
       "regionLabel": "한국",
-      "category": "사회 · 국내",
-      "date": "2026-12-28",
-      "title": "제주, 대체로 흐리다 오후부터 구름 많아",
-      "summary": "(제주=연합뉴스) 박지호 기자 = 28일 제주는 새벽까지 눈이 내리다 그친 뒤 대체로 흐리다 오후에 가끔 구름 많은 날씨를 보이겠다.",
-      "sourceName": "연합뉴스 (韓)",
-      "sourceUrl": "https://www.yna.co.kr/view/AKR20261228006000056"
+      "category": "정치 · 시위",
+      "date": "2026-12-27",
+      "title": "오세훈 서울시장, 광화문광장 1인 시위",
+      "summary": "오세훈 서울시장이 광화문광장에서 대법원장 탄핵소추를 규탄하며 대통령의 침묵을 비판하는 1인 시위를 진행했습니다.",
+      "sourceName": "조선일보",
+      "sourceUrl": "https://www.chosun.com/national/national_general/2026/12/27/RXGPPRDNZFH3BCBF7M4KA7HO4M/"
     },
     {
       "region": "kr",
       "flag": "🇰🇷",
       "regionLabel": "한국",
-      "category": "사회 · 국내",
-      "date": "2026-12-28",
-      "title": "제주 서부 앞바다·제주 북부 앞바다 풍랑주의보 해제",
-      "summary": "(제주=연합뉴스) 기상청은 제주도서부앞바다·제주도북부앞바다에 내렸던 풍랑주의보를 28일 오전 8시를 기해 해제한다고 밝혔다.",
-      "sourceName": "연합뉴스 (韓)",
-      "sourceUrl": "https://www.yna.co.kr/view/AKR20261228005500527"
+      "category": "정치 · 경제",
+      "date": "2026-12-27",
+      "title": "대통령, 한은 노조위원장에 \"지방이전 모범 보여달라\"",
+      "summary": "이 대통령이 한국은행 지방 이전 반대 활동 중인 노조위원장을 향해 선비 정신을 발휘해 모범을 보여달라고 발언했습니다.",
+      "sourceName": "한겨레",
+      "sourceUrl": "https://www.hani.co.kr/arti/politics/politics_general/1293872.html"
     },
     {
       "region": "kr",
       "flag": "🇰🇷",
       "regionLabel": "한국",
-      "category": "종합 · 사회",
-      "date": "2026-12-28",
-      "title": "“전쟁은 이제 충분하다”…트럼프의 쿠바 공격 움직임에 마가 내부서도 반발",
-      "summary": "원문 기사에서 상세 내용을 확인하세요.",
-      "sourceName": "한겨레 (韓)",
-      "sourceUrl": "https://www.hani.co.kr/arti/international/america/1293889.html"
+      "category": "정치 · 사법",
+      "date": "2026-12-27",
+      "title": "김민석 민주당 대표 \"탄핵은 사법정의 회복 책무\"",
+      "summary": "김민석 더불어민주당 대표가 당원들을 향해 대법원장 탄핵이 사법정의 회복을 위한 시대적 책무라고 강조했습니다.",
+      "sourceName": "한겨레",
+      "sourceUrl": "https://english.hani.co.kr/arti"
     },
     {
       "region": "kr",
       "flag": "🇰🇷",
       "regionLabel": "한국",
-      "category": "종합 · 사회",
-      "date": "2026-12-28",
-      "title": "세르비아 대선, 학생운동 진영 사이치치 압승…“남들이 본받는 나라 되기를”",
-      "summary": "원문 기사에서 상세 내용을 확인하세요.",
-      "sourceName": "한겨레 (韓)",
-      "sourceUrl": "https://www.hani.co.kr/arti/international/international_general/1293888.html"
+      "category": "증시 · 반도체",
+      "date": "2026-12-27",
+      "title": "SK하이닉스 미국 ADR, 본주보다 40% 고평가 괴리율 지속",
+      "summary": "SK하이닉스 미국주식예탁증서(ADR)가 국내 보통주 대비 약 40% 높은 가격 괴리율을 이어가며 시장의 관심이 집중되고 있습니다.",
+      "sourceName": "한겨레",
+      "sourceUrl": "https://english.hani.co.kr/arti"
+    },
+    {
+      "region": "kr",
+      "flag": "🇰🇷",
+      "regionLabel": "한국",
+      "category": "보안 · 사고",
+      "date": "2026-12-27",
+      "title": "오리온 협력사 포털 해킹…개인정보 2,440건 유출",
+      "summary": "오리온 상생협력포털시스템 등이 외부 공격을 받아 이름·주민등록번호가 포함된 개인정보 2,440건이 유출됐습니다.",
+      "sourceName": "한겨레",
+      "sourceUrl": "https://english.hani.co.kr/arti"
+    },
+    {
+      "region": "kr",
+      "flag": "🇰🇷",
+      "regionLabel": "한국",
+      "category": "생활 · 문화",
+      "date": "2026-12-27",
+      "title": "서울대공원 스카이리프트, 35년 만에 운행 종료",
+      "summary": "1991년 첫 운행을 시작한 서울대공원 스카이리프트가 27일을 끝으로 35년 역사를 마감합니다.",
+      "sourceName": "한겨레",
+      "sourceUrl": "https://english.hani.co.kr/arti"
+    },
+    {
+      "region": "kr",
+      "flag": "🇰🇷",
+      "regionLabel": "한국",
+      "category": "재난 · 안전",
+      "date": "2026-12-27",
+      "title": "전남 광주 주택 화재 삼 남매 참변·서울 많은 눈",
+      "summary": "성탄절 연휴 전남 광주 주택 화재로 어린이 삼 남매가 숨졌으며, 27일 서울 전역에 많은 눈이 내렸습니다.",
+      "sourceName": "KBS",
+      "sourceUrl": "https://www.youtube.com/watch?v=uqPbl-PrdoY"
     },
     {
       "region": "us",
       "flag": "🇺🇸",
       "regionLabel": "미국",
-      "category": "미국 · 종합",
-      "date": "2026-12-28",
-      "title": "Markets digest bank earnings after recent turmoil",
-      "summary": "원문 기사에서 상세 내용을 확인하세요.",
+      "category": "외교 · 안보",
+      "date": "2026-12-27",
+      "title": "미군, 쿠바 공격 가능성 검토 속 군사력 과시",
+      "summary": "트럼프 행정부가 대쿠바 군사 옵션을 저울질하는 가운데 카리브해 일대에서 미군의 군사 활동이 부각되고 있습니다.",
       "sourceName": "CNN (美 현지)",
-      "sourceUrl": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html"
+      "sourceUrl": "https://www.cnn.com/2026/12/27/asia/japan-tokuryu-crime-network-intl-hnk"
     },
     {
       "region": "us",
       "flag": "🇺🇸",
       "regionLabel": "미국",
-      "category": "미국 · 종합",
-      "date": "2026-12-28",
-      "title": "Still haven't filed your taxes? Here's what you need to know",
-      "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+      "category": "사회 · 치안",
+      "date": "2026-12-27",
+      "title": "일본 야쿠자 쇠퇴 속 신종 범죄조직 '토쿠류' 확산",
+      "summary": "전통적 조직폭력배가 줄어드는 틈을 타 익명·유동형 범죄 네트워크 토쿠류가 급부상하고 있다고 보도했습니다.",
       "sourceName": "CNN (美 현지)",
-      "sourceUrl": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html"
+      "sourceUrl": "https://www.cnn.com/2026/12/27/asia/japan-tokuryu-crime-network-intl-hnk"
     },
     {
       "region": "us",
       "flag": "🇺🇸",
       "regionLabel": "미국",
-      "category": "미국 · 종합",
-      "date": "2026-12-28",
-      "title": "Retail spending fell in March as consumers pull back",
-      "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+      "category": "경제 · 규제",
+      "date": "2026-12-27",
+      "title": "대마 유래 THC 금지 여파…3만여 업체 폐업 위기",
+      "summary": "연방법상 대마 유래 THC 제품이 1급 금지 물질로 지정되며 22만 5,000여 개의 일자리가 위협받고 있습니다.",
       "sourceName": "CNN (美 현지)",
-      "sourceUrl": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html"
+      "sourceUrl": "https://www.cnn.com/2026/12/27/economy/hemp-ban-laid-off-at-xmas"
     },
     {
       "region": "us",
       "flag": "🇺🇸",
       "regionLabel": "미국",
-      "category": "미국 · 종합",
-      "date": "2026-12-28",
-      "title": "Analysis: Fox News is about to enter the true No Spin Zone",
-      "summary": "This is it.",
+      "category": "기상 · 재난",
+      "date": "2026-12-27",
+      "title": "미 북동부 강력 눈폭풍(Nor'easter) 위협",
+      "summary": "강한 눈폭풍이 북동부를 향하면서 폭우와 폭설, 강풍으로 인한 연말 이동 차질이 우려됩니다.",
       "sourceName": "CNN (美 현지)",
-      "sourceUrl": "https://www.cnn.com/2023/04/14/media/fox-news-dominion-hnk-intl/index.html"
+      "sourceUrl": "https://www.cnn.com/2026/12/27/economy/hemp-ban-laid-off-at-xmas"
     },
     {
       "region": "us",
       "flag": "🇺🇸",
       "regionLabel": "미국",
-      "category": "미국 · 종합",
-      "date": "2026-12-28",
-      "title": "Silicon Valley Bank collapse renews calls to address disparities impacting entrepreneurs of color",
-      "summary": "When customers at Silicon Valley Bank rushed to withdraw billions of dollars last month, venture capitalist Arlan Hamilton stepped in to help some of the founders of color who panicked about losing access to payroll funds.",
+      "category": "보건 · 의료",
+      "date": "2026-12-27",
+      "title": "심장질환 새 진료지침 발표…위험도 계산 개편",
+      "summary": "의료진이 심혈관 질환 위험도를 평가하고 예방 조치를 권고하는 새로운 가이드라인이 공개됐습니다.",
       "sourceName": "CNN (美 현지)",
-      "sourceUrl": "https://www.cnn.com/2023/04/13/business/silicon-valley-bank-entrepreneurs-of-color-reaj/index.html"
+      "sourceUrl": "https://www.cnn.com/2026/12/27/economy/hemp-ban-laid-off-at-xmas"
     },
     {
       "region": "us",
       "flag": "🇺🇸",
       "regionLabel": "미국",
-      "category": "미국 · 경제",
-      "date": "2026-12-28",
-      "title": "How Ukraine Is Fighting Russia Around the World",
-      "summary": "Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.",
-      "sourceName": "NYT World (美 현지)",
-      "sourceUrl": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html"
+      "category": "기업 · 소비",
+      "date": "2026-12-17",
+      "title": "치폴레, 온라인 반발에 그릴 논스틱 시트 사용 중단",
+      "summary": "조리용 시트 안전성 논란이 확산하자 치폴레가 미국 등 약 2,000개 매장에서 해당 자재 사용을 중단하기로 했습니다.",
+      "sourceName": "NYT (美 현지)",
+      "sourceUrl": "https://www.nytimes.com/2026/12/16/business/chipotle-teflon-backlash-changes.html"
     },
     {
       "region": "us",
       "flag": "🇺🇸",
       "regionLabel": "미국",
-      "category": "미국 · 경제",
-      "date": "2026-12-28",
-      "title": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
-      "summary": "Warm weather disrupted Peru’s potato harvests before Christmas, forcing Lima’s chicken restaurants to alter or ration their fries.",
-      "sourceName": "NYT World (美 현지)",
-      "sourceUrl": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html"
+      "category": "통상 · 글로벌",
+      "date": "2026-12-14",
+      "title": "중국 무역흑자 1.2조 달러…유럽 '제2의 차이나 쇼크'",
+      "summary": "감자튀김부터 자동차·배터리까지 중국의 저가 공세가 거세지며 유럽 제조업 전반에 위기감이 커지고 있습니다.",
+      "sourceName": "NYT (美 현지)",
+      "sourceUrl": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html"
     },
     {
       "region": "us",
       "flag": "🇺🇸",
       "regionLabel": "미국",
-      "category": "미국 · 경제",
-      "date": "2026-12-28",
-      "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
-      "summary": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.",
-      "sourceName": "NYT World (美 현지)",
-      "sourceUrl": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html"
+      "category": "국제 · 분쟁",
+      "date": "2026-12-27",
+      "title": "러시아 공습으로 우크라이나 10명 사망·유럽 드론 침범",
+      "summary": "우크라이나 전역 공습 피해가 이어지는 가운데 인접 유럽국에서도 드론 영공 침범·추락이 보고됐습니다.",
+      "sourceName": "Washington Post (美 현지)",
+      "sourceUrl": "https://www.washingtonpost.com/world/2026/12/27/russia-ukraine-war-poland-drone-attack/fe408dfe-01da-11f2-8f0a-79edf4db0f21_story.html"
     },
     {
       "region": "us",
       "flag": "🇺🇸",
       "regionLabel": "미국",
-      "category": "미국 · 주요",
-      "date": "2026-12-28",
-      "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
-      "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
-      "sourceName": "CNBC Top (美 현지)",
-      "sourceUrl": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html"
+      "category": "재난 · 항공",
+      "date": "2026-12-27",
+      "title": "네팔 산악지대 헬기 추락으로 4명 전원 사망",
+      "summary": "겨울 안개 등 악천후 속 네팔 심릭에어 헬기가 산악지대에 추락해 탑승객 4명이 모두 숨졌습니다.",
+      "sourceName": "Washington Post (美 현지)",
+      "sourceUrl": "https://www.washingtonpost.com/world/2026/12/27/nepal-helicopter-crash/569ae58c-01c5-11f2-80de-af242cb53285_story.html"
     },
     {
       "region": "us",
       "flag": "🇺🇸",
       "regionLabel": "미국",
-      "category": "미국 · 주요",
-      "date": "2026-12-28",
-      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-      "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
-      "sourceName": "CNBC Top (美 현지)",
-      "sourceUrl": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
+      "category": "증시 · AI",
+      "date": "2026-12-27",
+      "title": "월가, 2027년 주도주로 'AI 하이퍼스케일러' 지목",
+      "summary": "M7 대신 아마존·MS·알파벳·메타 등 AI 클라우드 인프라 운영 기업들의 수익화 전망을 낙관했습니다.",
+      "sourceName": "WSJ 보도 인용",
+      "sourceUrl": "https://mobile.newsis.com/view/NISX20261227_0003924730"
     },
     {
       "region": "jp",
       "flag": "🇯🇵",
       "regionLabel": "일본",
-      "category": "일본 · 주요",
-      "date": "2026-12-28",
-      "title": "台風13号 影響は長時間続く 警戒を 台風15号の動きは?",
-      "summary": "大型で非常に強い台風13号は、沖縄本島の西の海上を進んでいます。沖縄・奄美では風や雨の影響が長時間続いていて、土砂災害などに厳重な警戒を続けてください。",
-      "sourceName": "NHK World (日 현지)",
-      "sourceUrl": "http://www3.nhk.or.jp/news/html/20260808/k10015199841000.html"
+      "category": "사회 · 안전",
+      "date": "2026-12-27",
+      "title": "니가타현 3세 남아 사망…보육시설 긴급 보호자회",
+      "summary": "니가타현 유자와정 측구에서 발견된 3세 남아가 숨지면서 해당 보육시설이 요코하마에서 긴급 설명회를 열었습니다.",
+      "sourceName": "아사히신문 (日 현지)",
+      "sourceUrl": "https://smart.asahi.com/v/article/ASVDW3D9VVDWUTIL00FM.php"
     },
     {
       "region": "jp",
       "flag": "🇯🇵",
       "regionLabel": "일본",
-      "category": "일본 · 주요",
-      "date": "2026-12-28",
-      "title": "北日本と東日本中心 9日も大気の状態が非常に不安定の見込み",
-      "summary": "8日は北日本から西日本にかけての広い範囲で大気の状態が非常に不安定になり、「記録的短時間大雨」の気象防災速報があわせて7回発表されるなど局地的な大雨となりました。9日も大気の状態が非常に不安定になる見込みで、低い土地の浸水や急な川の増水などに十分注意が必要です。",
-      "sourceName": "NHK World (日 현지)",
-      "sourceUrl": "http://www3.nhk.or.jp/news/html/20260808/k10015200211000.html"
+      "category": "정치 · 지방",
+      "date": "2026-12-26",
+      "title": "미야자키현 지사 선거 투개표…전·현직 양자 대결",
+      "summary": "16년 만의 복귀를 노리는 전 지사와 5선에 도전하는 현 지사가 지역경제 활성화를 두고 치열한 경쟁을 벌였습니다.",
+      "sourceName": "요미우리신문 (日 현지)",
+      "sourceUrl": "https://www.yomiuri.co.jp/local/kyushu/news/20261226-GYS1T00010/"
     },
     {
       "region": "jp",
       "flag": "🇯🇵",
       "regionLabel": "일본",
-      "category": "일본 · 주요",
-      "date": "2026-12-28",
-      "title": "愛知県内で水難事故相次ぐ 2人死亡",
-      "summary": "8日、愛知県内の海と川で水難事故が相次ぎ、2人が死亡しました。",
-      "sourceName": "NHK World (日 현지)",
-      "sourceUrl": "http://www3.nhk.or.jp/news/html/20260808/k10015200261000.html"
+      "category": "사건 · 사고",
+      "date": "2026-12-27",
+      "title": "요코하마시 목조주택 화재로 1명 사망",
+      "summary": "27일 새벽 요코하마시 사카에구의 2층 목조주택에서 화재가 발생해 시신 1구가 발견됐습니다.",
+      "sourceName": "요미우리신문 (日 현지)",
+      "sourceUrl": "https://www.yomiuri.co.jp/national/incident/20261227-GYT1T00090/"
+    },
+    {
+      "region": "jp",
+      "flag": "🇯🇵",
+      "regionLabel": "일본",
+      "category": "교통 · 사고",
+      "date": "2026-12-27",
+      "title": "고베시 시내버스 아파트 돌진…15명 중경상",
+      "summary": "27일 오전 고베시 다루미구 도로에서 시내버스가 아파트 건물에 돌진해 운전자와 승객 등 15명이 다쳤습니다.",
+      "sourceName": "요미우리신문 (日 현지)",
+      "sourceUrl": "https://www.yomiuri.co.jp/national/incident/20261227-GYT1T00082/"
+    },
+    {
+      "region": "jp",
+      "flag": "🇯🇵",
+      "regionLabel": "일본",
+      "category": "경제 · 생활",
+      "date": "2026-12-27",
+      "title": "2027년 1월 일본 가정용 전기·가스요금 인하",
+      "summary": "표준 가구 기준 월 전기요금이 713~910엔, 도시가스요금이 179~236엔 내려갈 전망입니다.",
+      "sourceName": "The Japan Times (日 현지)",
+      "sourceUrl": "https://www.japantimes.co.jp/latest-news/?pgno=1"
+    },
+    {
+      "region": "jp",
+      "flag": "🇯🇵",
+      "regionLabel": "일본",
+      "category": "외교 · 안보",
+      "date": "2026-12-27",
+      "title": "주일미군 주둔비 부담 57% 인상(1.66조 엔) 합의",
+      "summary": "2027회계연도부터 5년간 사상 최대 규모인 1.66조 엔의 주둔비 분담에 합의했습니다.",
+      "sourceName": "The Japan Times (日 현지)",
+      "sourceUrl": "https://www.japantimes.co.jp/latest-news/?pgno=1"
+    },
+    {
+      "region": "jp",
+      "flag": "🇯🇵",
+      "regionLabel": "일본",
+      "category": "안보 · 치안",
+      "date": "2026-12-27",
+      "title": "돈키호테 포인트 사기 9명 체포·안보 거점 35곳 추가",
+      "summary": "경시청이 포인트 부정 편취 혐의로 9명을 체포했고, 정부는 자위대 이용 공항·항만 35곳을 추가 지정했습니다.",
+      "sourceName": "The Japan Times (日 현지)",
+      "sourceUrl": "https://www.japantimes.co.jp/latest-news/?pgno=1"
+    },
+    {
+      "region": "th",
+      "flag": "🇹🇭",
+      "regionLabel": "태국",
+      "category": "치안 · 인권",
+      "date": "2026-12-27",
+      "title": "끄라비 인신매매 조직 용의자 14명 중 5명 체포",
+      "summary": "로힝야·방글라데시인을 말레이시아로 밀입국시키며 감금·협박한 조직 수사가 확대되고 있습니다.",
+      "sourceName": "Thai PBS World (泰 현지)",
+      "sourceUrl": "https://www.thaipbsworld.com/crime/574875"
+    },
+    {
+      "region": "th",
+      "flag": "🇹🇭",
+      "regionLabel": "태국",
+      "category": "교통 · 안전",
+      "date": "2026-12-27",
+      "title": "새해 '위험한 7일' 교통안전 캠페인 센터 가동",
+      "summary": "12월 29일~1월 4일 집중 단속 기간 동안 음주운전 단속과 응급 의료 대응을 강화합니다.",
+      "sourceName": "Nation Thailand (泰 현지)",
+      "sourceUrl": "https://www.nationthailand.com/news/general/40075123"
+    },
+    {
+      "region": "th",
+      "flag": "🇹🇭",
+      "regionLabel": "태국",
+      "category": "외교 · 아세안",
+      "date": "2026-12-27",
+      "title": "아누틴 총리, 메콩·란창 정상회의 참석차 출국",
+      "summary": "초국경 범죄 대응 등을 논의하기 위해 중국 구이린에서 열리는 5차 정상회의 공동 의장 자격으로 출국했습니다.",
+      "sourceName": "Nation Thailand (泰 현지)",
+      "sourceUrl": "https://www.nationthailand.com/news/asean/40075119"
+    },
+    {
+      "region": "th",
+      "flag": "🇹🇭",
+      "regionLabel": "태국",
+      "category": "환경 · 보건",
+      "date": "2026-12-27",
+      "title": "지역 공동체 상수도서 비소 농도 기준치 25배 검출",
+      "summary": "상수도 수질에서 안전 기준의 25배에 달하는 비소가 검출돼 주민 건강 우려가 제기됐습니다.",
+      "sourceName": "Bangkok Post (泰 현지)",
+      "sourceUrl": "https://www.bangkokpost.com/"
+    },
+    {
+      "region": "th",
+      "flag": "🇹🇭",
+      "regionLabel": "태국",
+      "category": "경제 · 여론",
+      "date": "2026-12-27",
+      "title": "니다폴 조사서 '경제난·에너지비' 올해 최대 불만",
+      "summary": "연말 설문조사에서 국민들이 2026년 가장 큰 어려움으로 경기 부진과 에너지 비용 상승을 꼽았습니다.",
+      "sourceName": "Bangkok Post (泰 현지)",
+      "sourceUrl": "https://www.bangkokpost.com/"
     },
     {
       "region": "cn",
       "flag": "🇨🇳",
       "regionLabel": "중국",
-      "category": "중국 · 종합",
-      "date": "2026-12-28",
-      "title": "From African classrooms to Egypt's medical app, China's open-source AI initiative trains Global South teachers in affordable computing to build local solutions",
-      "summary": "원문 기사에서 상세 내용을 확인하세요.",
+      "category": "우주 · 기술",
+      "date": "2026-12-27",
+      "title": "스마트 드래곤-3 로켓, 해상 위성 12기 발사 성공",
+      "summary": "타이위안 위성발사센터가 해상 발사 플랫폼에서 위성 12기를 성공적으로 궤도에 올렸습니다.",
       "sourceName": "Global Times (中 현지)",
-      "sourceUrl": "https://www.globaltimes.cn/page/202612/1375961.shtml"
+      "sourceUrl": "https://www.globaltimes.cn/page/202612/1376973.shtml"
     },
     {
       "region": "cn",
       "flag": "🇨🇳",
       "regionLabel": "중국",
-      "category": "중국 · 종합",
-      "date": "2026-12-28",
-      "title": "US FCC plan to bar Chinese testing labs could disrupt global electronics supply chains, raise industry costs: analysts",
-      "summary": "원문 기사에서 상세 내용을 확인하세요.",
+      "category": "국방 · 산업",
+      "date": "2026-12-27",
+      "title": "076형 강습상륙함 '쓰촨'함 진수 2주년",
+      "summary": "전자기 사출장치를 탑재한 중국 첫 076형 강습상륙함의 전력화 진척 상황을 조명했습니다.",
       "sourceName": "Global Times (中 현지)",
-      "sourceUrl": "https://www.globaltimes.cn/page/202610/1371820.shtml"
+      "sourceUrl": "https://www.globaltimes.cn/page/202612/1376965.shtml"
     },
     {
       "region": "cn",
       "flag": "🇨🇳",
       "regionLabel": "중국",
-      "category": "중국 · 종합",
-      "date": "2026-12-28",
-      "title": "South Africa freedom day memorial gathering reveals its pursuit of dignity and inclusive governance in post apartheid era",
-      "summary": "원문 기사에서 상세 내용을 확인하세요.",
+      "category": "로봇 · AI",
+      "date": "2026-12-27",
+      "title": "휴머노이드 로봇, 경주장에서 공장 현장까지 도약",
+      "summary": "시범 대회를 넘어 실제 제조 라인으로 확산 중인 중국 휴머노이드 로봇의 지난 1년을 돌아봤습니다.",
       "sourceName": "Global Times (中 현지)",
-      "sourceUrl": "https://www.globaltimes.cn/page/202608/1368830.shtml"
+      "sourceUrl": "https://www.globaltimes.cn/page/202612/1376978.shtml"
     },
     {
-      "region": "de",
-      "flag": "🇩🇪",
-      "regionLabel": "독일",
-      "category": "독일 · 주요",
-      "date": "2026-12-28",
-      "title": "China: Star-Podcasterin Zhuge Yiyang über den Westen, die Gen Z und KI",
-      "summary": "Hier erklärt die chinesische Starpodcasterin Zhuge Yiyang, 29, was der Westen an ihrer Heimat missversteht – und warum die Gen Z in China und den USA dieselben Ängste hat.",
-      "sourceName": "Der Spiegel (獨 현지)",
-      "sourceUrl": "https://www.spiegel.de/ausland/china-star-podcasterin-zhuge-yiyang-ueber-den-westen-die-gen-z-und-ki-a-b8e67c10-9448-4d3d-adc4-77aa49535b23#ref=rss"
+      "region": "cn",
+      "flag": "🇨🇳",
+      "regionLabel": "중국",
+      "category": "교육 · 혁신",
+      "date": "2026-12-27",
+      "title": "알고리즘·로봇·드론 혁신 챌린지 개최",
+      "summary": "알고리즘 프로그래밍, 로봇 공학, 드론 응용 분야를 아우르는 대규모 기술 경진대회가 열렸습니다.",
+      "sourceName": "Global Times (中 현지)",
+      "sourceUrl": "https://www.globaltimes.cn/page/202612/1376987.shtml"
     },
     {
-      "region": "de",
-      "flag": "🇩🇪",
-      "regionLabel": "독일",
-      "category": "독일 · 주요",
-      "date": "2026-12-28",
-      "title": "USA: Eine Demokratin und eine Republikanerin kämpfen gegen KI-Datenzentren",
-      "summary": "Terri Saunders ist Demokratin, Mary Patrick ist Republikanerin. Die beiden verbindet nicht viel. Doch nun haben sie ein gemeinsames Ziel: den Ausbau von Datenzentren in den USA zu stoppen.",
-      "sourceName": "Der Spiegel (獨 현지)",
-      "sourceUrl": "https://www.spiegel.de/ausland/usa-eine-demokratin-und-eine-republikanerin-kaempfen-gegen-ki-datenzentren-a-bc6e814c-216d-43db-b7c8-1ed0e12fb05f#ref=rss"
+      "region": "cn",
+      "flag": "🇨🇳",
+      "regionLabel": "중국",
+      "category": "사회 · 인구",
+      "date": "2026-12-26",
+      "title": "치솟는 결혼 지참금('차이리')이 결혼 기피 요인",
+      "summary": "과도한 지참금 부담이 청년 남성들의 결혼 포기로 이어지며 저출생 심화 요인으로 지적됐습니다.",
+      "sourceName": "SCMP (中/홍콩 현지)",
+      "sourceUrl": "https://www.scmp.com/topics/china-society"
     },
     {
-      "region": "de",
-      "flag": "🇩🇪",
-      "regionLabel": "독일",
-      "category": "독일 · 주요",
-      "date": "2026-12-28",
-      "title": "Serbien: Oppositionskandidat Radomir Saičić liegt bei Präsidentenwahl klar vorn",
-      "summary": "Der 65-jährige Chemieprofessor Radomir Saičić wird aller Voraussicht nach neuer Präsident von Serbien. Bei der Wahl holte er ersten Ergebnissen zufolge mehr als 80 Prozent der Stimmen. Eine Stichwahl bleibt damit aus.",
-      "sourceName": "Der Spiegel (獨 현지)",
-      "sourceUrl": "https://www.spiegel.de/ausland/serbien-oppositionskandidat-radomir-saicic-liegt-bei-praesidentenwahl-klar-vorn-a-ed257543-9e9e-409e-bb46-8354ba0fb0c5#ref=rss"
+      "region": "jo",
+      "flag": "🇯🇴",
+      "regionLabel": "요르단",
+      "category": "중동 · 안보",
+      "date": "2026-12-27",
+      "title": "요르단, 사우디 향한 후티 반군 공격 규탄",
+      "summary": "리야드에서 요격된 미사일 파편 낙하로 여성 2명이 숨진 가운데 요르단이 지속적인 공격을 규탄했습니다.",
+      "sourceName": "Jordan Times",
+      "sourceUrl": "https://jordantimes.com/news/local/jordan-condemns-continued-houthi-attacks-on-saudi-arabia"
+    },
+    {
+      "region": "jo",
+      "flag": "🇯🇴",
+      "regionLabel": "요르단",
+      "category": "중동 · 외교",
+      "date": "2026-12-27",
+      "title": "이라크 당국, 미 대사관 위협 친이란 세력에 강경 대응",
+      "summary": "카타이브 헤즈볼라의 경고 직후 이라크 당국이 강경 진압 의지를 밝혔으며 고위 대표단이 테헤란을 방문했습니다.",
+      "sourceName": "Jordan Times",
+      "sourceUrl": "https://jordantimes.com/news/region/iraq-authorities-vow-to-respond-with-iron-fist-after-pro-iran-group-threats"
+    },
+    {
+      "region": "jo",
+      "flag": "🇯🇴",
+      "regionLabel": "요르단",
+      "category": "국제 · 안전",
+      "date": "2026-12-26",
+      "title": "인도 북동부 불법 탄광 폭발로 근로자 8명 사망",
+      "summary": "인도에서 2주 새 두 번째 광산 참사가 발생하며 최소 8명의 노동자가 목숨을 잃었습니다.",
+      "sourceName": "Jordan Times",
+      "sourceUrl": "https://jordantimes.com/news/world/illegal-coal-mine-blast-kills-eight-in-india-reports"
+    },
+    {
+      "region": "fr",
+      "flag": "🇫🇷",
+      "regionLabel": "프랑스",
+      "category": "재정 · 정치",
+      "date": "2026-12-19",
+      "title": "프랑스 의회, 표결 없이 2027년 예산안 최종 통과",
+      "summary": "세바스티앵 르코르뉘 총리 정부가 극우 국민연합(RN)의 일부 요구를 수용하며 불신임안을 넘긴 끝에 2027년 예산안을 강행 처리했으며, 일부 항목은 헌법위원회 심사를 거칠 예정입니다.",
+      "sourceName": "RFI (佛 현지)",
+      "sourceUrl": "https://www.modernghana.com/news/1555063/frances-parliament-finally-passes-2027-budget.html"
+    },
+    {
+      "region": "fr",
+      "flag": "🇫🇷",
+      "regionLabel": "프랑스",
+      "category": "사회 · 물가",
+      "date": "2026-12-20",
+      "title": "성탄절 앞둔 프랑스 전국 고물가 시위…도심 행진 금지",
+      "summary": "파리 5,500여 명 등 제10차 주말 고물가 항의 시위가 이어진 가운데, 법원의 파리 도심 행진 금지와 낭트·보르도·마르세유 등에서의 충돌로 상점가 긴장이 높아졌습니다.",
+      "sourceName": "AFP 파리 (佛)",
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests"
+    },
+    {
+      "region": "fr",
+      "flag": "🇫🇷",
+      "regionLabel": "프랑스",
+      "category": "치안 · 소비",
+      "date": "2026-12-20",
+      "title": "시위 충돌로 660여 명 체포…성탄절 쇼핑객 50% 급감",
+      "summary": "전국 고물가 시위 충돌 여파로 660명 이상이 체포되고 도심 복구 작업이 진행됐으며, 상인들은 성탄절 직전 주말 방문객이 평소 대비 절반으로 줄었다고 호소했습니다.",
+      "sourceName": "AFP 파리 (佛)",
+      "sourceUrl": "https://www.nampa.org/text/23094981"
     }
-  ]
+  ],
+  "fxHistory10Y": {
+    "USD": {
+      "label": "미국 달러 (1 USD)",
+      "short": "USD",
+      "flag": "🇺🇸",
+      "unit": "원",
+      "color": "#ea580c",
+      "points": [
+        [
+          "2016-12",
+          1165.32,
+          0.0
+        ],
+        [
+          "2017-07",
+          1126.77,
+          -3.31
+        ],
+        [
+          "2017-12",
+          1086.96,
+          -6.72
+        ],
+        [
+          "2018-05",
+          1067.0,
+          -8.44
+        ],
+        [
+          "2018-12",
+          1128.02,
+          -3.2
+        ],
+        [
+          "2019-08",
+          1213.42,
+          4.13
+        ],
+        [
+          "2020-01",
+          1165.85,
+          0.05
+        ],
+        [
+          "2020-03",
+          1253.95,
+          7.61
+        ],
+        [
+          "2020-10",
+          1135.61,
+          -2.55
+        ],
+        [
+          "2021-01",
+          1102.96,
+          -5.35
+        ],
+        [
+          "2021-08",
+          1161.4,
+          -0.34
+        ],
+        [
+          "2022-04",
+          1228.93,
+          5.46
+        ],
+        [
+          "2022-09",
+          1378.96,
+          18.33
+        ],
+        [
+          "2023-02",
+          1246.75,
+          6.99
+        ],
+        [
+          "2023-12",
+          1299.19,
+          11.49
+        ],
+        [
+          "2024-04",
+          1376.43,
+          18.12
+        ],
+        [
+          "2024-12",
+          1434.45,
+          23.09
+        ],
+        [
+          "2025-07",
+          1381.64,
+          18.56
+        ],
+        [
+          "2025-12",
+          1474.66,
+          26.55
+        ],
+        [
+          "2026-05",
+          1518.65,
+          30.32
+        ],
+        [
+          "2026-08",
+          1405.86,
+          20.64
+        ],
+        [
+          "2026-10",
+          1333.24,
+          14.41
+        ],
+        [
+          "2026-12",
+          1333.29,
+          14.41
+        ]
+      ]
+    },
+    "JPY": {
+      "label": "일본 엔 (100 JPY)",
+      "short": "100 JPY",
+      "flag": "🇯🇵",
+      "unit": "원",
+      "color": "#0284c7",
+      "points": [
+        [
+          "2016-12",
+          1027.4,
+          0.0
+        ],
+        [
+          "2017-06",
+          1018.4,
+          -0.88
+        ],
+        [
+          "2017-11",
+          976.54,
+          -4.95
+        ],
+        [
+          "2018-01",
+          929.59,
+          -9.52
+        ],
+        [
+          "2018-03",
+          1033.3,
+          0.57
+        ],
+        [
+          "2018-12",
+          1014.0,
+          -1.3
+        ],
+        [
+          "2019-07",
+          1090.9,
+          6.18
+        ],
+        [
+          "2020-04",
+          1138.26,
+          10.79
+        ],
+        [
+          "2020-12",
+          1050.61,
+          2.26
+        ],
+        [
+          "2022-03",
+          1059.12,
+          3.09
+        ],
+        [
+          "2022-07",
+          950.76,
+          -7.46
+        ],
+        [
+          "2022-12",
+          965.16,
+          -6.06
+        ],
+        [
+          "2023-06",
+          909.96,
+          -11.43
+        ],
+        [
+          "2023-11",
+          875.76,
+          -14.76
+        ],
+        [
+          "2024-05",
+          870.21,
+          -15.3
+        ],
+        [
+          "2024-08",
+          925.76,
+          -9.89
+        ],
+        [
+          "2024-12",
+          932.31,
+          -9.26
+        ],
+        [
+          "2025-05",
+          965.23,
+          -6.05
+        ],
+        [
+          "2025-11",
+          934.12,
+          -9.08
+        ],
+        [
+          "2026-06",
+          946.08,
+          -7.92
+        ],
+        [
+          "2026-08",
+          871.26,
+          -15.2
+        ],
+        [
+          "2026-10",
+          842.61,
+          -17.99
+        ],
+        [
+          "2026-12",
+          823.42,
+          -19.85
+        ]
+      ]
+    },
+    "CNY": {
+      "label": "중국 위안 (1 CNY)",
+      "short": "CNY",
+      "flag": "🇨🇳",
+      "unit": "원",
+      "color": "#dc2626",
+      "points": [
+        [
+          "2016-12",
+          168.83,
+          0.0
+        ],
+        [
+          "2017-04",
+          163.34,
+          -3.25
+        ],
+        [
+          "2017-09",
+          171.91,
+          1.82
+        ],
+        [
+          "2017-12",
+          164.55,
+          -2.54
+        ],
+        [
+          "2018-10",
+          163.22,
+          -3.32
+        ],
+        [
+          "2019-08",
+          171.81,
+          1.77
+        ],
+        [
+          "2020-03",
+          176.72,
+          4.67
+        ],
+        [
+          "2020-10",
+          169.69,
+          0.51
+        ],
+        [
+          "2021-06",
+          174.48,
+          3.34
+        ],
+        [
+          "2021-11",
+          184.64,
+          9.37
+        ],
+        [
+          "2022-04",
+          192.81,
+          14.2
+        ],
+        [
+          "2022-09",
+          198.95,
+          17.84
+        ],
+        [
+          "2023-02",
+          183.89,
+          8.92
+        ],
+        [
+          "2023-07",
+          179.52,
+          6.33
+        ],
+        [
+          "2023-12",
+          181.62,
+          7.58
+        ],
+        [
+          "2024-04",
+          189.95,
+          12.51
+        ],
+        [
+          "2024-12",
+          197.15,
+          16.78
+        ],
+        [
+          "2025-05",
+          192.64,
+          14.1
+        ],
+        [
+          "2025-12",
+          209.31,
+          23.98
+        ],
+        [
+          "2026-05",
+          223.46,
+          32.36
+        ],
+        [
+          "2026-08",
+          208.35,
+          23.41
+        ],
+        [
+          "2026-10",
+          199.16,
+          17.96
+        ],
+        [
+          "2026-12",
+          198.85,
+          17.78
+        ]
+      ]
+    },
+    "THB": {
+      "label": "태국 바트 (1 THB)",
+      "short": "THB",
+      "flag": "🇹🇭",
+      "unit": "원",
+      "color": "#059669",
+      "points": [
+        [
+          "2016-12",
+          32.74,
+          0.0
+        ],
+        [
+          "2017-02",
+          32.13,
+          -1.88
+        ],
+        [
+          "2017-09",
+          34.33,
+          4.86
+        ],
+        [
+          "2018-02",
+          34.17,
+          4.37
+        ],
+        [
+          "2018-12",
+          34.56,
+          5.55
+        ],
+        [
+          "2019-08",
+          39.86,
+          21.74
+        ],
+        [
+          "2020-01",
+          38.63,
+          17.99
+        ],
+        [
+          "2020-10",
+          36.48,
+          11.42
+        ],
+        [
+          "2021-08",
+          35.74,
+          9.16
+        ],
+        [
+          "2022-04",
+          36.54,
+          11.61
+        ],
+        [
+          "2022-09",
+          37.95,
+          15.91
+        ],
+        [
+          "2023-04",
+          38.69,
+          18.16
+        ],
+        [
+          "2023-07",
+          36.89,
+          12.67
+        ],
+        [
+          "2023-12",
+          37.11,
+          13.33
+        ],
+        [
+          "2024-04",
+          37.19,
+          13.57
+        ],
+        [
+          "2024-09",
+          40.42,
+          23.44
+        ],
+        [
+          "2024-12",
+          42.01,
+          28.32
+        ],
+        [
+          "2025-07",
+          42.68,
+          30.36
+        ],
+        [
+          "2025-12",
+          46.9,
+          43.23
+        ],
+        [
+          "2026-03",
+          46.66,
+          42.52
+        ],
+        [
+          "2026-05",
+          46.42,
+          41.77
+        ],
+        [
+          "2026-08",
+          42.54,
+          29.92
+        ],
+        [
+          "2026-10",
+          39.84,
+          21.69
+        ],
+        [
+          "2026-12",
+          39.3,
+          20.04
+        ]
+      ]
+    }
+  },
+  "countryInsights": [
+    {
+      "region": "kr",
+      "flag": "🇰🇷",
+      "name": "한국",
+      "badge": "내수 점검 · 연말 지표 주목",
+      "headline": "소비심리 둔화 속 11월 실물 반등과 물가 확인이 핵심",
+      "points": [
+        "12월 소비자심리지수(CCSI) 102.0(8개월 최저), 1년 기대인플레이션율 2.7% 상승.",
+        "10월 생산(-2.1%)·소비(-4.2%)·투자(-0.9%) 동반 감소 이후 12/30~31 지표 반등 여부가 관건.",
+        "최강 한파(서울 체감 -20도)·노로바이러스 7주째 증가 등 겨울철 민생·보건 부담 유의."
+      ],
+      "takeaway": "고금리·체감물가 부담이 이어지는 만큼 가계 소비 여력과 수출·제조업 회복 속도를 함께 보세요."
+    },
+    {
+      "region": "us",
+      "flag": "🇺🇸",
+      "name": "미국",
+      "badge": "고물가 · 고금리 지속",
+      "headline": "목표치를 웃도는 PCE 물가와 7%대 모기지가 경기 변수",
+      "points": [
+        "연준 선호 PCE 물가 3.8%(목표 2% 상회), 30년 모기지 7.21%로 주거비 부담 지속.",
+        "원/달러 10년 변동률 +14.41%(1,165.32원 → 1,333.29원), 2026년 5월 고점(1,518.65원) 대비 진정.",
+        "연방 차원의 AI 일자리 영향 추적과 성탄 연휴 겨울 폭풍·아동 플랫폼 소송 등 사회 이슈 병존."
+      ],
+      "takeaway": "미국 금리가 높게 유지되면 글로벌 자금 흐름과 원/달러 환율 변동성이 커지기 쉽습니다."
+    },
+    {
+      "region": "jp",
+      "flag": "🇯🇵",
+      "name": "일본",
+      "badge": "금리 정상화 · 역대급 엔저",
+      "headline": "도쿄 물가 3% 돌파로 추가 금리 인상 압력 확대",
+      "points": [
+        "도쿄 12월 물가 3% 상회로 일본은행(BOJ)의 기준금리(1.50%) 추가 인상 가능성 증가.",
+        "100엔당 원화 환율 10년 변동률 -19.79%(1,027.40원 → 824.08원)로 10년 최저 수준.",
+        "요양시설 고령자 학대(1,432건 최다)·마이넘버 30만 계정 유출 가능성 등 고령화·보안 과제 부각."
+      ],
+      "takeaway": "엔저가 장기화된 만큼 일본 여행·수입 비용은 낮아지지만, BOJ 인상 시 급격한 엔화 반등(엔캐리 청산)을 유의하세요."
+    },
+    {
+      "region": "cn",
+      "flag": "🇨🇳",
+      "name": "중국",
+      "badge": "미·중 통상 · 완화 기조",
+      "headline": "무역휴전 연장 직후 반도체 규제 갈등이 재점화",
+      "points": [
+        "부산 무역휴전 6개월 연장(2027-07-10) 하루 만에 미국 반도체 수출통제 법안 서명 예고로 불확실성 확대.",
+        "위안/원 10년 변동률 +17.81%(168.83원 → 198.91원), 1년 LPR 3.00% 동결로 경기 지지.",
+        "보육 보조금 2,900만 명 지급·AI 기반 과학교육 개편으로 저출생·미래 인재 대응 병행."
+      ],
+      "takeaway": "중국은 한국 수출 비중이 큰 만큼 미·중 반도체 갈등과 위안화 흐름이 국내 증시·소재 기업에 직결됩니다."
+    },
+    {
+      "region": "th",
+      "flag": "🇹🇭",
+      "name": "태국",
+      "badge": "수입 급증 · 바트화 강세",
+      "headline": "수출 호조보다 빠른 수입 급증으로 무역적자 확대",
+      "points": [
+        "11월 수출 +29.7% 증가에도 수입이 +68.1% 급증해 무역적자 147억 7,000만 달러로 확대.",
+        "바트/원 10년 변동률 +20.11%(32.74원 → 39.33원)로 4개 비교국 중 10년 상승률 1위.",
+        "방콕 24개 구 PM2.5 기준치 초과, 무상 기초교육 12→15년 확대 법안 승인 등 환경·교육 변화 주목."
+      ],
+      "takeaway": "태국 여행·교역 시 바트화가 10년 전보다 약 20% 비싸졌고, 기준금리 1.00% 동결 속 에너지·수입물가 흐름이 중요합니다."
+    }
+  ],
+  "fxUpdatedAt": "2026-12-28 08:25 KST",
+  "dailyTerms": [
+    {
+      "id": "t_base_rate",
+      "category": "통화정책 · 기초",
+      "title": "기준금리 (Policy Rate)",
+      "sub": "모든 시중 금리의 출발점이 되는 금리",
+      "meaning": "중앙은행이 시중은행과 거래할 때 기준으로 삼는 금리로, 예금·대출·채권 금리에 연쇄적으로 영향을 줍니다.",
+      "example": "기준금리가 오르면 예금 이자는 늘지만 대출 이자와 기업 투자 비용도 함께 증가합니다."
+    },
+    {
+      "id": "t_fiscal",
+      "category": "정부 · 정책",
+      "title": "재정정책 (Fiscal Policy)",
+      "sub": "정부가 세금과 예산으로 경기를 조절",
+      "meaning": "중앙은행의 통화정책과 달리, 정부가 세율 조정과 공공지출로 경기를 부양하거나 진정시키는 정책입니다.",
+      "example": "정부가 인프라 투자를 늘리는 확장적 재정은 경기를 살리지만 국가부채 부담을 키울 수 있습니다."
+    },
+    {
+      "id": "t_pmi",
+      "category": "경기지표 · 기업",
+      "title": "PMI (구매관리자지수)",
+      "sub": "50 기준으로 보는 제조업·서비스업 체감",
+      "meaning": "기업 구매 담당자들에게 신규 주문·생산·고용을 조사해 산출하며, 50 이상이면 확장, 미만이면 위축입니다.",
+      "example": "중국 제조업 PMI가 50 아래로 내려가면 원자재·수출 경기 둔화 신호로 해석합니다."
+    }
+  ],
+  "dailyQuiz": [
+    {
+      "id": "q_base_rate",
+      "question": "1. 중앙은행이 물가를 잡기 위해 기준금리를 인상하는 주된 목적은?",
+      "options": [
+        "시중 소비·투자 열기를 식히기 위해",
+        "대출을 더 많이 유도하기 위해",
+        "수입 물가를 올리기 위해"
+      ],
+      "answer": 0,
+      "explain": "금리가 오르면 저축 유인이 커지고 대출·소비가 줄어 물가 상승 압력이 완화됩니다."
+    },
+    {
+      "id": "q_fiscal",
+      "question": "2. 다음 중 중앙은행이 아닌 '정부'가 직접 실행하는 정책 수단은?",
+      "options": [
+        "기준금리 결정",
+        "세금 조정과 정부 예산 지출",
+        "양적완화(QE)"
+      ],
+      "answer": 1,
+      "explain": "세금과 예산은 정부의 재정정책이고, 기준금리·QE는 중앙은행의 통화정책입니다."
+    },
+    {
+      "id": "q_pmi",
+      "question": "3. 구매관리자지수(PMI)의 경기 확장·위축 기준선은?",
+      "options": [
+        "0",
+        "50",
+        "100"
+      ],
+      "answer": 1,
+      "explain": "PMI는 50을 기준으로 초과하면 경기 확장, 미만이면 위축을 뜻합니다."
+    }
+  ],
+  "termsUpdatedAt": "2026-12-28"
 }
