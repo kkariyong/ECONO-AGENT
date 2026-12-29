@@ -1,41 +1,41 @@
 {
-  "updatedAt": "2026-12-29 06:30 KST",
+  "updatedAt": "2026-12-30 06:31 KST",
   "fxRates": {
     "USD": {
       "code": "USD",
       "name": "미국 달러",
       "flag": "🇺🇸",
       "unit": 1,
-      "krwPerUnit": 1333.8042,
-      "delta": -1.4,
-      "deltaPct": -0.11
+      "krwPerUnit": 1338.5959,
+      "delta": 4.79,
+      "deltaPct": 0.36
     },
     "JPY": {
       "code": "JPY",
       "name": "일본 엔",
       "flag": "🇯🇵",
       "unit": 100,
-      "krwPerUnit": 8.2374,
-      "delta": -0.88,
-      "deltaPct": -0.11
+      "krwPerUnit": 8.2338,
+      "delta": -0.36,
+      "deltaPct": -0.04
     },
     "CNY": {
       "code": "CNY",
       "name": "중국 위안",
       "flag": "🇨🇳",
       "unit": 1,
-      "krwPerUnit": 199.501,
-      "delta": -0.07,
-      "deltaPct": -0.04
+      "krwPerUnit": 200.0411,
+      "delta": 0.54,
+      "deltaPct": 0.27
     },
     "THB": {
       "code": "THB",
       "name": "태국 바트",
       "flag": "🇹🇭",
       "unit": 1,
-      "krwPerUnit": 39.2251,
-      "delta": -0.12,
-      "deltaPct": -0.32
+      "krwPerUnit": 39.3128,
+      "delta": 0.09,
+      "deltaPct": 0.22
     }
   },
   "news": [
@@ -152,107 +152,107 @@
       "regionLabel": "한국",
       "category": "사회 · 국내",
       "date": "2026-12-29",
-      "title": "경북대에 5천명 운집…전국 대학서 탄핵 규탄 결의안 잇단 가결",
+      "title": "식당 여주인 흉기 협박하고 폭행한 50대 남성…구속영장은 기각",
       "titleOriginal": "",
-      "summary": "경북대에 5천명 운집…전국 대학서 탄핵 규탄 결의안 잇단 가결",
+      "summary": "식당 여주인 흉기 협박하고 폭행한 50대 남성…구속영장은 기각",
       "sourceName": "연합뉴스",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ncGZEaEdzSUZYcVYwSVpzeUt0N1hNYzV0cDYyT3hNMDlJMVVPN2NMY25Gend5T3F6Q29jZHpjdTQ1QW85UUx6anBuSDlLRHRtZjNKOG9laXZ0TlnSAWBBVV95cUxNcFJiTEx1OTNFaFdmTUNuMjlYYjl1NklyLV90X3BfcjVrWTJ4UWJ5WXBnVHE1Y1d6NlFnd1ljbG9nWFR4M3VMNWltMVMwc1VCYUlJbDBkOU1YMkJuc3VUY1A?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40N3IxeU1USmVUeUVJWk1sOTFlNkVnVzdMaXB4WGhFTTFZV0lscW9DaW0wSFpGZktJUDB0TUlvVEM1S05meHNxSHU1Z3BwdTZZbzAwYkRFbUZXTXfSAWBBVV95cUxNcmlEcGlVWXd0M01EcmFkbmNVMlhHSkZJM0VjQ2pDV2xiNlliWVowYTNOajFpT3NOU2FHQUJKVld1NUVwODN5VG00VS1YX2hVX3hEZGpGeGlnVHhkeUZFQXQ?oc=5"
     },
     {
       "region": "kr",
       "flag": "🇰🇷",
       "regionLabel": "한국",
       "category": "사회 · 국내",
-      "date": "2026-12-28",
-      "title": "[美 쿠바 공격] '좌파 동지' 멕시코·브라질, 美 공습 일제 규탄",
+      "date": "2026-12-29",
+      "title": "[날씨] 수요일 출근길 영하 11도 강추위…밤부터 제주 눈·비",
       "titleOriginal": "",
-      "summary": "[美 쿠바 공격] '좌파 동지' 멕시코·브라질, 美 공습 일제 규탄",
+      "summary": "[날씨] 수요일 출근길 영하 11도 강추위…밤부터 제주 눈·비",
       "sourceName": "연합뉴스",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XTEJpYU16M1dUU25lQVJrVVRZVEJ0VTY2MF96X1V2M3dGZ2JfUEZOc2ZMRHhGcTRxSW14ZV9ZX0ZjOEFkTndMWTlVYmtaYi1VSF9sMVQ5cndueUnSAWBBVV95cUxQSnBmel85SzM1XzFLQlZCcW9FS0dMSlFlNHVZY2pubDJnNzdqNUQtVzVTWG1GandnWGJoWDVVRC03ZklySHViMnlVckRRREVRT2dHZ1dpa1VDbE02QnVTdGs?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15UTBkd1Z0Q1o5MWJ6WnQ2bjRlQlBJa1J5RTI1UzhVcUxCeE1GMHphYzN1dzRwOW1KQXRpR0k4cnVMd2wwaVlNbWpKTjM0YVFtUjBtbER1QlNwRWPSAWBBVV95cUxPSTFRUWRxRTk0WmtyWWlZckE1T2NIeHJJcnlPVzdLMDNPa2UwakZNMEFxcXRtT2V6MHNuNXNnZDlmZDJsZjIwYkxlWjd2YzJnX2ZlZHJrUEVuSzJ6WmlIeks?oc=5"
     },
     {
       "region": "kr",
       "flag": "🇰🇷",
       "regionLabel": "한국",
       "category": "종합 · 뉴스",
-      "date": "2026-12-29",
-      "title": "경찰, 미국 대학 입학시험 '대리 응시' 브로커 등 송치",
+      "date": "2026-12-30",
+      "title": "라울 카스트로 \"생포되느니 죽여달라\" 가족에 지시",
       "titleOriginal": "",
-      "summary": "경찰, 미국 대학 입학시험 '대리 응시' 브로커 등 송치",
+      "summary": "라울 카스트로 \"생포되느니 죽여달라\" 가족에 지시",
       "sourceName": "YTN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xN2R5LTVUYWQwSFZTdV9mVmExd3V5MmNXN3NrQXRwa2p2VWhuNTVoN19NSnhwekhUdlpDaXMzUDczVXlTTkc0YkhOTC15MHFpS3ZGRlNtMEVWQVYzbHc?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYcm11TmlzMmM2a2RyT203dTFLYV9xRHhPTnc5MmV5Y01oNTZLVHJQdUhJclhuT0N0U2xaTmJ5Q2NmOFlSdkttUEVybmxuemMxNW81VXR3UnlFMjBJU0E?oc=5"
     },
     {
       "region": "kr",
       "flag": "🇰🇷",
       "regionLabel": "한국",
       "category": "종합 · 뉴스",
-      "date": "2026-12-29",
-      "title": "뉴스START 12월 29일 04:35 ~ 05:34",
+      "date": "2026-12-30",
+      "title": "누리호부터 물의 비밀까지...2026 과학계 결산",
       "titleOriginal": "",
-      "summary": "뉴스START 12월 29일 04:35 ~ 05:34",
+      "summary": "누리호부터 물의 비밀까지...2026 과학계 결산",
       "sourceName": "YTN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96RWE2WVJKWGdMeURRdWlPVFF2aXNIb2RrTDVVcjZXcldmLVdMY241NGlwMl9NM21ZTl81eHBOTFdxN1dFOFdOOVFEdENYc0hfOGl4TXZ5TElDaExndHNvM0FuVmNfUQ?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qby1VS3hOX3BwNzZReXlsVy0xVzAzbGVpcmNYTTdLdXhyZVVpcXN3SWNNX1AwOEF0T29OODJib1BKbG5kSjJlb2VKc1E1bEcwT01xR1kwY3NCZVFmU3c?oc=5"
     },
     {
       "region": "kr",
       "flag": "🇰🇷",
       "regionLabel": "한국",
       "category": "종합 · 뉴스",
-      "date": "2026-12-29",
-      "title": "한준호 행안부 장관 후보자 인사청문회",
+      "date": "2026-12-30",
+      "title": "‘결혼·2세’ 허경환, ‘방송연예대상’ 최우수상에 오열 “집에 2명 기다려”",
       "titleOriginal": "",
-      "summary": "한준호 행안부 장관 후보자 인사청문회",
+      "summary": "‘결혼·2세’ 허경환, ‘방송연예대상’ 최우수상에 오열 “집에 2명 기다려”",
       "sourceName": "JTBC",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHcHphNklyTFdqMDFEbTZWVGUyalBnU1FCbmNFUGY2V21KOHVnMUVnNVctOGRuX3RvZHFMZHRzN294c29rdWtVQQ?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0ckVNblQwMkJXMi03TkQtYTFUZDVNMHlzTkNQV3AtUmtUT29wTjQ0cmhkb01OTjdtemZoOGhPTjVDQlZodXhkYnZsVklLVHJueHpxRg?oc=5"
     },
     {
       "region": "kr",
       "flag": "🇰🇷",
       "regionLabel": "한국",
       "category": "종합 · 뉴스",
-      "date": "2026-12-29",
-      "title": "쿠바 대통령 \"비열한 공격이자 중상모략\"...국제사회도 미국 규탄",
+      "date": "2026-12-30",
+      "title": "방송미디어통신심의위원회, 공공기관 이전 공식 반발...\"대상 제외 요구\"",
       "titleOriginal": "",
-      "summary": "쿠바 대통령 \"비열한 공격이자 중상모략\"...국제사회도 미국 규탄",
+      "summary": "방송미디어통신심의위원회, 공공기관 이전 공식 반발...\"대상 제외 요구\"",
       "sourceName": "JTBC",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BLVR3MFk2TkF0cVdncXZzN2owRXRyemxpcVJUeWxGbmZPYUhWcmZJVUo2b0dmMjNlenJXVm1QVEJ5LXB4QW5IRFdIbG00dnNQU3BFLQ?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aY2RFMEl5VE1pWFpwZGhWQXo1VGJ1MWVOTU9ZQnZyZlRUQklrSXVaTzJBN3g4bFJpYXBOVjFmb3JGd1VOQlczcVpqTDJLSmVyaWFhSA?oc=5"
     },
     {
       "region": "kr",
       "flag": "🇰🇷",
       "regionLabel": "한국",
       "category": "종합 · 사회",
-      "date": "2026-12-29",
-      "title": "쿠바, 미국과 전격 단교…“공습 전후 대화 없었다”",
+      "date": "2026-12-30",
+      "title": "경제난 속 내부통제 강화…카스트로 “생포되느니 죽음을”",
       "titleOriginal": "",
-      "summary": "쿠바, 미국과 전격 단교…“공습 전후 대화 없었다”",
+      "summary": "경제난 속 내부통제 강화…카스트로 “생포되느니 죽음을”",
       "sourceName": "KBS",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3NjlrMlpxcTVRNFh6emNOTGhDLXFBYm5mQjdyNnpPNHZWT2x2UXJTRWVVUVptZGxlbEZvNEU1T1JSWHNMSjlqazJOOTJCcHZOQ3dRNm56U3FiOUlxclZ5Q3luQkNjTUowTGN6azZB?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVUWVwSFhwVXNUTnRGQUFoWXhQY2RjZ1ptcExQdi1KWTJTemF3S3RucXJEVzlWMXNFT2V0ajBxb2tIT1hvRE4wbjB5RVVyWjhnaVJNNUF5MGJJUnA5UG04VHhyS3lJQQ?oc=5"
     },
     {
       "region": "kr",
       "flag": "🇰🇷",
       "regionLabel": "한국",
       "category": "종합 · 사회",
-      "date": "2026-12-29",
-      "title": "F-35 넉 대로 때렸다…악천후 속 한밤 전격 타격",
+      "date": "2026-12-30",
+      "title": "“미국인 58%는 쿠바 공습 반대”…‘피맛 본 트럼프’ 폭주 우려",
       "titleOriginal": "",
-      "summary": "F-35 넉 대로 때렸다…악천후 속 한밤 전격 타격",
+      "summary": "“미국인 58%는 쿠바 공습 반대”…‘피맛 본 트럼프’ 폭주 우려",
       "sourceName": "KBS",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00bDZTYmpfVV9NWnNXc0FFV1RSWXQ2Y0ZwOEljbGsxaGNQcXBvbGtWRk1ieXBCdkFWdFhrUjFmbXFRMkJ2V3VSUUpGSC1JRm9YUS1BanJ4ZkVOYmxhSTRxZTkwVjJydw?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HdDRkaHZ4RG9Eb0hNX0ZkZXQ4bDBVRU9pRmd4TnFhdEUwWnozVVBsd0NBTGdzb1NxMDJSSlRKdE1yMC1QRC04d29RUkJWalh1aElfRGZGTnVCZU9qTFU1MlJIbGxFUQ?oc=5"
     },
     {
       "region": "kr",
       "flag": "🇰🇷",
       "regionLabel": "한국",
       "category": "종합 · 사회",
-      "date": "2026-12-29",
-      "title": "눈 오는 밤, 따뜻한 군밤의 3가지 건강 효능",
+      "date": "2026-12-30",
+      "title": "유재석 제쳤다!..'배구여제' 김연경, '2026 MBC 연예 '대상'의 주인공! [종합]",
       "titleOriginal": "",
-      "summary": "눈 오는 밤, 따뜻한 군밤의 3가지 건강 효능",
+      "summary": "유재석 제쳤다!..'배구여제' 김연경, '2026 MBC 연예 '대상'의 주인공! [종합]",
       "sourceName": "조선일보",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44Z1AxRUhoTmhCOHlXaEZiZEFQRmpFcF9xTjNyY0JtMFhxWFc5SkJ3Rnh3VVVBQk0tTF9Ub3dFUDdWN3RDYnp1eEMwTTJ5a045eXlLNzNTOVFFNngzNlpKM3dKSkxfOTVBV2RiNFh30gFwQVVfeXFMUDFCdDZLbENJWmUxZHFweGk4VmktSUJsaDF6NVdkdm5jZkpZQW1TelJSbHc3aXlDYS03QmlYY3o2SF93WG1uSUM5bXdnMnBTM3lMTERSZ05Rem4yVGJTeXlNVFFTWUx6YTNjZ05FbERDRg?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSTR0bk5YQlNyNDg0V2xDcldlRndOTGVlSWwxOWc1NUtNOVdmLTZxdDYyWk9xQm9pc0wzRDZvR2t2NUM2bEMtVlctWS03eGZWb28ycVhtbmJ2cHRnbVZvZTlTNk1TWDYyNTZaRnVGWUVNNkoxLWRIUWh4RUVnUy16dmNZTHdrS05sNHk0Qi00NA?oc=5"
     },
     {
       "region": "kr",
@@ -260,131 +260,143 @@
       "regionLabel": "한국",
       "category": "종합 · 사회",
       "date": "2026-12-29",
-      "title": "“전쟁은 이제 충분하다”…트럼프 ‘쿠바 공격’ 움직임에 마가 내부서도 반발",
+      "title": "정청래, 김민석 징계 기각에 “더 큰 부메랑으로 돌아올 것” 반발",
       "titleOriginal": "",
-      "summary": "“전쟁은 이제 충분하다”…트럼프 ‘쿠바 공격’ 움직임에 마가 내부서도 반발",
+      "summary": "정청래, 김민석 징계 기각에 “더 큰 부메랑으로 돌아올 것” 반발",
       "sourceName": "한겨레",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nYV9POXdMTTY3Q29RelBJRWdhUnJQREZyS2hnS3J4Y1F6LU1QdDJuLWdaMkwwUDBsWE5JVGdEX01NV3lHd1NRWU5rdWdUaDl4eVZBZFhWLTIzalhCbG9Dd1A0dy15LUpIV3BnWFFrQQ?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nazlKc3U1LW9hSVRVd21WN0NhUHl4Vnhfb01odWd0REc4c3pYN0VBNEZneWdlTFVyMnIyeEViQk5lVHBzQS1pTFJGNktNM0Y5bWFIMGdxR3lROFRCRFU4NDJmNHp5N3lfOGdWRzVWakxCUERM?oc=5"
     },
     {
       "region": "us",
       "flag": "🇺🇸",
       "regionLabel": "미국",
       "category": "미국 · 종합",
-      "date": "2026-12-29",
-      "title": "크리스티아누 호날두는 언제 1,000골을 달성할까요?",
-      "titleOriginal": "When will Cristiano Ronaldo reach 1,000 goals?",
-      "summary": "크리스티아누 호날두는 언제 1,000골을 달성할까요?",
+      "date": "2026-12-30",
+      "title": "마이크 왈츠(Mike Waltz)는 미국의 쿠바 공격 시기를 옹호한다",
+      "titleOriginal": "Mike Waltz defends timing of US strikes on Cuba",
+      "summary": "마이크 왈츠(Mike Waltz)는 미국의 쿠바 공격 시기를 옹호한다",
       "sourceName": "CNN (美 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcVVjUy1DMEpCTmNUclVmV09EWG45Y091U0FiaFZZMUl4NTVHM2JhV2p2RE5Lb0QyTml3c1J1UUpnUUhsb3pJMENyMWZ3Q3I2Q1RRVG55NGduWUhRejBTM3M0ZjFqWFNpTnMycWVmRUNjWlpFWTk3alJtWmJYRG5fZzNMQzN5YXhlaThhdGNaNkZDdU8zMHMxUGtwcW5UR29U?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ3RLUzlVZzNSaTBKRzBRd0RGX2dTNHN3cjNlclVaUkZNU2VQUzJ3Z3JRZ0VNU09ndkI4R1V0WE5iZHRpOHJJMTBpQnA0TFJSTmstMy1jaTFhOFNZSlRnZjRON1MzMnVzdFFBZGxtMnpBOC1uU05IcGVKSmtXSlFxOXFzWGpxS3E0MExlNw?oc=5"
     },
     {
       "region": "us",
       "flag": "🇺🇸",
       "regionLabel": "미국",
       "category": "미국 · 종합",
-      "date": "2026-12-29",
-      "title": "CNN.com",
-      "titleOriginal": "CNN.com",
-      "summary": "CNN.com",
+      "date": "2026-12-30",
+      "title": "- CNN",
+      "titleOriginal": "- CNN",
+      "summary": "CNN",
       "sourceName": "CNN (美 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GbzRfTjd6bHlsQ2Uwd0h2eHgtT3ZJeU1JcDlFTmF6akRMVmhSMElRU2M1TW9hSzFscWJ5ZHEwSnU0N3N5M1Ixc1VPXzNyVTlzeWJpb3d6YnhOemlxcDN2V0RuaWRZSzBwME1oaENn?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EMG82QllBOUU5T1V1Mmt1cVNzR0lCYVR1eEVsenNxWmt5ZHpZWTRqNjBYUTlONWlQSDlBMnl2c2RNLXlhQWU5UzFHdlhTMkdiRG41aHBqQmFjeFcwalZiQU9vb0dYamRxOTZDb1Nuc0k?oc=5"
     },
     {
       "region": "us",
       "flag": "🇺🇸",
       "regionLabel": "미국",
       "category": "미국 · 종합",
-      "date": "2026-12-29",
-      "title": "마르코 루비오가 쿠바에 대한 행정부 정책을 어떻게 설계했는가",
-      "titleOriginal": "How Marco Rubio engineered the administration’s policy on Cuba",
-      "summary": "마르코 루비오가 쿠바에 대한 행정부 정책을 어떻게 설계했는가",
+      "date": "2026-12-30",
+      "title": "보고서에 따르면 블록버스터 NBA 트레이드에는 앤서니 데이비스와 드레이먼드 그린이 포함되어 있습니다.",
+      "titleOriginal": "Blockbuster NBA trade involves Anthony Davis and Draymond Green, according to reports",
+      "summary": "보고서에 따르면 블록버스터 NBA 트레이드에는 앤서니 데이비스와 드레이먼드 그린이 포함되어 있습니다.",
       "sourceName": "CNN (美 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTXJNYkl5Ynhrc2JJejBvcFc2WDJIYWVUMXBvWVlza3Q0SldmdXNLRlRrdFRyY0ZHOGt1NEJSQmxiYUtNeFpNQjFVdjA1RVdWRW1DZFdHTE0zVXVLRkFhcmpwb0VGLXBQcUsxdXE3aHl5NWx4V2lCTkxvY0s4dk00b2EtYnUtajA?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPajhhUzYyMUE2RzJHVW5PVmNaMGFFZ3VGVWdvYy1fTFA3TUhFRWRJMm9MQzZMTEkyRFI0YS1ybGNCbXpHaFVyYW9RcTE0V2VQdm1nSzN3ekZnajB2RE5Ka0VxMkZDUkdlNnRpU05YYjdzcktnanVsTXJ0T1M3ZU5kdQ?oc=5"
     },
     {
       "region": "us",
       "flag": "🇺🇸",
       "regionLabel": "미국",
       "category": "미국 · 주요",
-      "date": "2026-12-29",
-      "title": "미국인들은 치매 환자 돌봄에 대해 완전히 잘못 생각하고 있었을까요?",
-      "titleOriginal": "Have Americans Been Thinking About Dementia Care All Wrong?",
-      "summary": "뉴욕 타임스",
+      "date": "2026-12-30",
+      "title": "2026년에 우리를 사로잡은 13가지 팟캐스트",
+      "titleOriginal": "13 Podcasts That Captivated Us in 2026",
+      "summary": "뉴욕 타임즈",
       "sourceName": "NYT (美 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN1Jwc05SdDdCWVFDZElqYkV3LTJoTmRPeFF4NVVmWnlKOFkxT05Vd1dUUmZXUUVhdzFfUW5nRG82bFNtcUU4VDdHUGdGcm9jemw4ek4yOEpidzFqUXhUVnFaQ1B5VFpDZWhMYmoyY3B0YzNBQnZSOGFfYWp3V0ZLckVfNy1Dd1ZOQmc?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNa3FPRGFUcEVPUm1EWkdBdTY0b29oZTJKLTZUcFk5NnlHeWszOFAyTkhmMHJVU2tUekZGZmlNcWtMTUNweEZDSl9sLWtweWlHUkhZMmZIaE52ZklVY2RUWF81Z24xOF8tMVpyd3VRRS1ldG40OEM0QmpwZUpLUjNHYUsxOGZHQQ?oc=5"
     },
     {
       "region": "us",
       "flag": "🇺🇸",
       "regionLabel": "미국",
       "category": "미국 · 주요",
-      "date": "2026-12-29",
-      "title": "그리고 수상자는… 메트로폴리탄 미술관의 그리스 오디세이",
-      "titleOriginal": "And the Winner Is … a Greek Odyssey at the Met Museum",
-      "summary": "뉴욕 타임스",
+      "date": "2026-12-30",
+      "title": "프라이빗 리트리트에서는 Meta A.I. 수석은 AI를 '지체자'라고 불렀습니다. 대체할 것이다",
+      "titleOriginal": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+      "summary": "뉴욕 타임즈",
       "sourceName": "NYT (美 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS0ZDMGJNRzNYTGh2QzRHZF8tX1p5cjl0Y0xKbzNHdVFFSkQ5RUJDdVc3TXVlNWlkRUpUa2ViM3NZNjJvaFoyMlNVTkZoSzI0Qnoza2RhWE1DbFA3bEhadU9pbWp0eGJoWVg0ZFJkNkQtX25OOUh5MnRCd01tQlk1ZXF1TXhOV2lVdnZBci1ONE84U0JzbFBCWjdhelZRQ0NY?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWpXdVlzc3p0OHNFSXFIM0U2dGY4N2JUdVdZYm9hS0VNYUdraTRncUZ0WUtMWEFrSk5EczM3SE9LWVRyZlhvWHVadnl4MW5KMnFtTWRubXUzTTN3cFN1ejRGbmVrVTg1Qy0yZWJtOFNSQll6YnBab1VMYWlRTUd4NEtpdmJZQQ?oc=5"
     },
     {
       "region": "us",
       "flag": "🇺🇸",
       "regionLabel": "미국",
       "category": "미국 · 주요",
-      "date": "2026-12-29",
-      "title": "시각적 분석 결과, 쿠바 드론이 위협이었다는 트럼프의 주장은 근거가 없는 것으로 드러남",
-      "titleOriginal": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
-      "summary": "뉴욕 타임스",
+      "date": "2026-12-30",
+      "title": "Wizards는 Draymond Green이 포함된 패키지를 위해 Anthony Davis를 Warriors로 교환합니다: 출처",
+      "titleOriginal": "Wizards trade Anthony Davis to Warriors for package that includes Draymond Green: Sources",
+      "summary": "뉴욕 타임즈",
       "sourceName": "NYT (美 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdkdvUGUxZlFjaFVsYmVteUdiaDR4S3MyQWJfb1RSRHAwSFhiYzQ1TVliUDRnMXFSem5QUTAwMzFtQlJqSnpiU3Z3ZkQ4N19ibkEzdlVYdmZrTzFsaWZQQzJ1R2lObVprN0J4ckN2Q2lzTkxkZEZTbzdIbHVlMkU3UUdsb09KOHY1Y1psb1g1eVFTSUk?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYlJUZ1pRN25UNXhWS0ZZSk9sX1ZzWGtJMkxzT2M0Z2ZWT0lnQkFvbUd4Tnh4UUowNWN0MmdQWVVVTWlvQWxKTi12dHdkTFNlY1ZUUW1tdHlvVk1QUWszRU9wTGZjWkJjSTlPajJ1M3lEaG1TazBGRVBaeTEzWnBTUlh2Q3lKenhNSmFHakZZZUFTQlpXSHdkay1zR1hFa0tIQmgtbGNBZEZkVmVnOVpxWHlVaGliYmdD?oc=5"
     },
     {
       "region": "us",
       "flag": "🇺🇸",
       "regionLabel": "미국",
       "category": "미국 · 주요",
-      "date": "2026-12-29",
-      "title": "대니얼 존스, 이번 시즌 6번째로 인터셉션을 당한 팔콘스 쿼터백이 되다",
-      "titleOriginal": "Daniel Jones becomes 6th Falcons QB to throw an interception this season",
-      "summary": "The Washington Post(워싱턴 포스트). pp.",
+      "date": "2026-12-30",
+      "title": "Google은 최근 사이버 공격의 피해자입니다.",
+      "titleOriginal": "Google is the latest victim of a cyberattack",
+      "summary": "워싱턴 포스트",
       "sourceName": "Washington Post (美 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSTZGeXNpQUx6Sjd5SndRRXRsLWJyR1JSRlJVYjJlam12WFlzS3E2ald2azNwcGc4SERKdWNBelliV0ZnNmItemh2Y01BVVU0b3ZfNHZXLWZTeDBTYlJ5RFg5R1VVd3B1MExhbWYtRXdsZjdGc1A5ODJ1SlFMemFVb0poZ0g3U2cyLURZc3JrbGxlZ2h2c3QtNDlZTHdWVGRrX2c3UEswcjVWUy1iamM3YXpfYU5WWC1wNHNpQVhlMmI?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONm1IOVV4WnRNcS1obVJqdWpxcGphVEFKR3ZDRDBCbTBtMDNlejNQRUpDcFVUcV80Z0Y4MWQwdkVTRGtDR1J1RDg4aUFGbTJ2SjdNUmh0T1JZUGdJbndIRmR5VDNxNF9vVDB3akw2ZDZfVUI2N3RFblAxUEpTb2ZfUVNjakJ1N1B1VnA5NnB1MXU0NzQ?oc=5"
     },
     {
       "region": "us",
       "flag": "🇺🇸",
       "regionLabel": "미국",
       "category": "미국 · 주요",
-      "date": "2026-12-29",
-      "title": "가자지구 보건부, 이스라엘-하마스 전쟁으로 인한 팔레스타인 사망자 수가 75,000명에 달했다고 밝힘",
-      "titleOriginal": "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says",
-      "summary": "The Washington Post(워싱턴 포스트). pp.",
+      "date": "2026-12-30",
+      "title": "의견 | 아직은 네타냐후에 대해 글을 쓰지 마세요",
+      "titleOriginal": "Opinion | Don’t write Netanyahu off just yet",
+      "summary": "워싱턴 포스트",
       "sourceName": "Washington Post (美 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMGVKZjBvMTZIMk9hWjBrRmVVVlhMSWpVQTk1Rko3VnVNbDFSREduU1g2cVRpVTFUY1RETWJBY28zVDhCVlE4dWpqZENWa2FJOEtrNEU5Ti1oSm5qMlVpYnNFQnZ1amJZMDNGWE4yOUM3aExkNERoT0d0eEY4dnhNWWtOYnFPMzdKUnJJVWxfOW5WWG8za29nSW1LRFV1TGtLQXE0YUF2bWhJeEdzd3Q3Tnp0VjRSNXpHb2k1QWQycDNEUzhrV1ozZ1pZVmczTFFCeFE?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcUx3eE1GMkNnVnlydmVFdng2TURrMUt6ZUdyb2g3N1VxZERyaE1JUzJSRmhuQlctQVR3dVppaC13ejdhUVpNUWNkM1FtOW42Z0loa0lWOEc0RHExUUZ1R3hJaHhHZDgwS0M0b21rTlB2RWN5WGo3LXhIM2VsQ0tnRFhpTzM1QTVvR2w4RkZTTlo1ejdyQnpjVC1jdnJ6WXQ2S0xKaklCYkZ2Zw?oc=5"
     },
     {
       "region": "us",
       "flag": "🇺🇸",
       "regionLabel": "미국",
       "category": "미국 · 경제",
-      "date": "2026-12-29",
-      "title": "11월 중국 산업 이익 증가율 둔화",
-      "titleOriginal": "China Industrial Profit Growth Slows in November",
-      "summary": "11월 중국 산업 이익 증가율 둔화",
+      "date": "2026-12-30",
+      "title": "메가캡 기술주가 정상으로 돌아왔습니다. 그들을 장엄한 7인이라고 부르지 마세요.",
+      "titleOriginal": "Megacap Tech Stocks Are Back on Top. Just Don’t Call Them the Magnificent Seven.",
+      "summary": "메가캡 기술주가 정상으로 돌아왔습니다. 그들을 장엄한 7인이라고 부르지 마세요.",
       "sourceName": "WSJ (美 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeDBGeE1BYjJpYTNvVDJINldiWHZhbndjWUZtd0xEc0VGc1BsMXRhaXh2a0liMjkzdlFrQmpxX1VDdlpha3JvbzJpamxrMjlnNUVkbEZrOUcwNTFGSk9laENGTkNIVUZJQi1ibThIX2VKX0dJZUtyeE0yeFppYXZTbnh2cmtiSnQ0MGdVeTRVMA?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclN4SVNaYTNZY19Ub2REcXgxSjQ1LWJGelJKbFVHaGxvekJCUnJ4cXgtNnFIZHZjVF96VS0zdHhtMEQwYW5JVHFnbEJ0XzJLMm84LUlZbER4WkxsdHlFbTBGT1BmNC1qaF9rRGoycHpYd0ZVd3U0X2s3WkF1WU9BX3k3TjBROVhTekRBQ1RuSTMyano4NlRObkFsYmpTeHhIY3phMWo4MEY1bWU1YWNoQ0lKN2FSQQ?oc=5"
     },
     {
       "region": "us",
       "flag": "🇺🇸",
       "regionLabel": "미국",
       "category": "미국 · 경제",
-      "date": "2026-12-29",
-      "title": "후티 반군의 공격으로 사우디아라비아 수도에서 2명 사망",
-      "titleOriginal": "Houthi Attack Kills Two in Saudi Capital",
-      "summary": "후티 반군의 공격으로 사우디아라비아 수도에서 2명 사망",
+      "date": "2026-12-30",
+      "title": "멀티태스킹 덕분에 우리는 이제 하루 32시간을 살고 있습니다. 우리의 두뇌는 지쳤습니다.",
+      "titleOriginal": "Thanks to Multitasking, We Now Live a 32-Hour Day. Our Brains Are Exhausted.",
+      "summary": "멀티태스킹 덕분에 우리는 이제 하루 32시간을 살고 있습니다. 우리의 두뇌는 지쳤습니다.",
       "sourceName": "WSJ (美 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX250cHJBTlY5RkVYRzg5TW9EN0g5R3FZV2dkUHlMdlZfTWdlbFlicDlWdEZNQWZ4QV9ERVl2NnVBa0NxYjJxNHJSRElmTTZYWmVYcVJFRU5wempjTVFGMENMT2NnQVRYRXFSQTVjZU5JbUV2Zjd5MXFraDB4MDVmXzFrY014SktTUEdkSjZB?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVGFXaEdJVWtDaXYyVFYtT3JybWZhblNtUnVEaWFwVVdlSi1rMVVoanJ1ZWoxLWFRQ3dNOHJTTDZSVmZNTmh1a2pmQ3lJWV9Ld196ZnMtcjFGVlpGRlZpQlVTYjBWZDRjb3FkR25VWFZEUjhkV19zS2I0VGdobVIxOU1ORQ?oc=5"
+    },
+    {
+      "region": "jp",
+      "flag": "🇯🇵",
+      "regionLabel": "일본",
+      "category": "일본 · 종합",
+      "date": "2026-12-30",
+      "title": "남녀 2명은 목격되어 사망 다른 사고로 거리에 있었는지 오이타·우사시의 국도",
+      "titleOriginal": "男女2人はねられ死亡 別の事故で路上にいたか 大分・宇佐市の国道 [大分県]",
+      "summary": "남녀 2명은 목격되어 사망 다른 사고로 거리에 있었는지 오이타·우사시의 국도",
+      "sourceName": "아사히신문 (日 현지)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16MEh3SXNNTnZHUnp4RExhdzhNbVhIZnE2aFBfWlpUbmdBVnRvMEw3REhqcjZ2cUVPd1lRYWp0NlhjRXB1dDNrVThtU3JkMU85WUZMWlJsSVhGMlU1NjlvTlpWZ2RzS1k?oc=5"
     },
     {
       "region": "jp",
@@ -392,23 +404,23 @@
       "regionLabel": "일본",
       "category": "일본 · 종합",
       "date": "2026-12-29",
-      "title": "가코 내친왕 32세가 되다 재해 피해자들에게 마음을 쓰고 지원하는 사람들에게 경의를 표하다",
-      "titleOriginal": "佳子さま32歳に 災害の被災者らに心寄せ、支援する人たちへ敬意",
-      "summary": "가코 내친왕 32세가 되다 재해 피해자들에게 마음을 쓰고 지원하는 사람들에게 경의를 표하다",
+      "title": "한국의 여객기 착륙 사고로부터 2년 유족 등 진상 규명과 책임자의 처벌 요구한다",
+      "titleOriginal": "韓国の旅客機着陸事故から2年 遺族ら真相究明と責任者の処罰求める",
+      "summary": "한국의 여객기 착륙 사고로부터 2년 유족 등 진상 규명과 책임자의 처벌 요구한다",
       "sourceName": "아사히신문 (日 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oemQyUW9mZU4yUHJMYzlNSzlSTjNRVTRmV21DdjhINTlOak85cmp5X3hHSkg5cFpweWktbVI5WVVZdTF3RzN0ZGJqTGdqMEJHUGljQ21FTEotdkRaN0xZVnptb0dDX2c?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoeXZBVFZMVlQ1T3pIblpkOVl4WU1qcG95MVNaOUJlRmExQ1JyZU1UYTMxWEFiS0hDTENJM0pZWjZFalpVTWpsOWphTUR5NldndE4zVVR3cnp2VzRISVh1MFZNZHFBM1k?oc=5"
     },
     {
       "region": "jp",
       "flag": "🇯🇵",
       "regionLabel": "일본",
       "category": "일본 · 종합",
-      "date": "2026-12-28",
-      "title": "[사진 모음] 나카이 아미, 미우라 카오, 리카신 등 아이스쇼 합동 공연",
-      "titleOriginal": "【写真まとめ】中井亜美、三浦佳生、りかしんらエキシビション競演",
-      "summary": "[사진 모음] 나카이 아미, 미우라 카오, 리카신 등 아이스쇼 합동 공연",
-      "sourceName": "아사히신문 (日 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GYjlPTHNzUV9lWnB4Tkp2TUx4MXNDWnpZaTctTGxEcE5HTTVveWR2NGduYUJKdEprUkNjSFZPUGVCTFZ6NUVtZkRjUFF5M2lBektGNEhXLXBDMFEzWnpWNnJNN2pHS2s?oc=5"
+      "date": "2026-12-30",
+      "title": "후와짱 재데뷔 1주년 만에 패전",
+      "titleOriginal": "フワちゃん再デビュー1周年で敗戦",
+      "summary": "후와짱 재데뷔 1주년 만에 패전",
+      "sourceName": "Yahoo! JAPAN (日 현지)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBdWdBM2lPNERtTlRGTjhzR1V4SlcwU1hUakJ5OTRDTVRUNFJsZGtsV25jYWNpMlJzNHJERExxcFVtQURHV3d6THNMdlBxTTM0?oc=5"
     },
     {
       "region": "jp",
@@ -416,35 +428,23 @@
       "regionLabel": "일본",
       "category": "일본 · 종합",
       "date": "2026-12-29",
-      "title": "미국 대통령 기자회견 쿠바 공격 정당화",
-      "titleOriginal": "米大統領会見 キューバ攻撃正当化",
-      "summary": "미국 대통령 기자회견 쿠바 공격 정당화",
+      "title": "4500만엔 도난과 통보 효고현 아마가사키시의 노상",
+      "titleOriginal": "4500万円盗難と通報 兵庫県尼崎市の路上",
+      "summary": "4500만엔 도난과 통보 효고현 아마가사키시의 노상",
       "sourceName": "Yahoo! JAPAN (日 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xMmZQT1BScjBZTV84SV9qaXllbDlYUlpDNUN5djUxQm1yc0w1eWZxN0pKTTlpQXVWZnhWckw2WVUyOTlva25YTjJmNkpCa2lw?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pcnBXVHJtSlY0ekZDdVZkM0JzTk5idzFGN0g4UGJaTzQ1QUFNNS1MZHVrT1NyNXBGY2FGT242LXkwWnQ5Xy13YU0zaUIyck54?oc=5"
     },
     {
       "region": "jp",
       "flag": "🇯🇵",
       "regionLabel": "일본",
       "category": "일본 · 종합",
-      "date": "2026-12-28",
-      "title": "쿠바 외무장관, 미국과의 외교 관계 단절 선언 \"자국 방위권 있다\"",
-      "titleOriginal": "キューバ外相、米との外交関係断絶を表明 「自国防衛の権利ある」",
-      "summary": "쿠바 외무장관, 미국과의 외교 관계 단절 선언 \"자국 방위권 있다\"",
+      "date": "2026-12-29",
+      "title": "우에다 신야, 오다 에이이치로 씨 억제하고 있는 구마모토현 출신 「스타」 랭킹 1위에 환희 「다음의 현 지사선에 나옵니다!」(스포츠 경보)",
+      "titleOriginal": "上田晋也、尾田栄一郎さん抑えての熊本県出身「スター」ランキング１位に歓喜「次回の県知事選に出ます！」（スポーツ報知）",
+      "summary": "우에다 신야, 오다 에이이치로 씨 억제하고 있는 구마모토현 출신 「스타」 랭킹 1위에 환희 「다음의 현 지사선에 나옵니다!」(스포츠 경보)",
       "sourceName": "Yahoo! JAPAN (日 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43QmV6RG5CRnB3MWhTNHpXbGFYY2ZiM2JHYU42VTM4LUszQUdRNWxUa01Kb2xucENvM0NLakcycEhxV3RRRWlHanlZdmxfY3ZG?oc=5"
-    },
-    {
-      "region": "jp",
-      "flag": "🇯🇵",
-      "regionLabel": "일본",
-      "category": "일본 · 종합",
-      "date": "2026-12-28",
-      "title": "후지이 카제의 형 후지이 소라, 홍백가합전에서 연주",
-      "titleOriginal": "藤井風の兄・藤井空 紅白で演奏へ",
-      "summary": "후지이 카제의 형 후지이 소라, 홍백가합전에서 연주",
-      "sourceName": "Yahoo! JAPAN (日 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhWUxnM056eDZCUUVZaDBBM2tVdmFFaW95UnZQTHZjOXo2YU0wZXdKYjVjWURrbzQyaENPSTZFclBLbW5vdlJLVU5aNnh4ajY4?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yVjd4VU1HWmxyN1U0by1mZHdSaG0zZ2FGbDZUVzZ4SnhOY3ppejR6REFMQ05IUW9EcGtqejdta0JSeTgtSEZYZ2NrM1FHNmRjMTd2UXVudklEdTlac0tJOTBXX0pvV3pzd1c0eHhxU0RmYUl5ZUpNOFJYMWdGakU?oc=5"
     },
     {
       "region": "jp",
@@ -452,11 +452,11 @@
       "regionLabel": "일본",
       "category": "일본 · 주요",
       "date": "2026-12-29",
-      "title": "니가타현 유자와정의 배수로에서 발견된 3세 아동, 사인은 익사… 눈놀이에서 숙소로 돌아가는 길에 빠진 듯",
-      "titleOriginal": "新潟・湯沢町の側溝で発見された３歳児、死因は溺死…雪遊びから宿舎に帰る途中で落ちたか",
-      "summary": "니가타현 유자와정의 배수로에서 발견된 3세 아동, 사인은 익사… 눈놀이에서 숙소로 돌아가는 길에 빠진 듯",
+      "title": "이토요카당이 중국 사업 매각에, 주식 90%를 중국 기업에… 현지에서 소비 침체가 이어 국내 슈퍼에 주력",
+      "titleOriginal": "イトーヨーカ堂が中国事業売却へ、株式９割を中国企業に…現地で消費低迷が続き国内スーパーに注力",
+      "summary": "이토요카당이 중국 사업 매각에, 주식 90%를 중국 기업에… 현지에서 소비 침체가 이어 국내 슈퍼에 주력",
       "sourceName": "요미우리신문 (日 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE16c0lYZmNPblVJYW13UldWWlRobDU0akVPcDRpdEpmTVJEaU1xUXl0RkwwdW5ISGhsd25jTWZJS01zczJPcFp0emtGSXpPbFp6bzJ2bC1vYWFwdVpyTl9aVWJEalQwT2U1Z1Vka0dWc2E0UQ?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14TU1VaXlxUk50dHFqQUItYllJUGhyVFd5YXNkVGJUR3ZMX3d5eC1LeDJQbzJVXzBtU20tRkVtZkVSR3RmN3FEeEdTaUlXYzNSVTNHVUpfRFctaWxwWlNEWUxCN3o?oc=5"
     },
     {
       "region": "jp",
@@ -464,167 +464,191 @@
       "regionLabel": "일본",
       "category": "일본 · 주요",
       "date": "2026-12-29",
-      "title": "'전통의 점프 위크' 개막전, 마루야마 노조미 3위…노르딕 스키 월드컵 점프",
-      "titleOriginal": "「伝統のジャンプ週間」開幕戦、丸山希が３位に…ノルディックスキーＷ杯ジャンプ",
-      "summary": "'전통의 점프 위크' 개막전, 마루야마 노조미 3위…노르딕 스키 월드컵 점프",
+      "title": "외무성, 쿠바의 위험정보를 '도항중지권고'로 끌어올려… 체류방인에게 출국 검토 등 호소",
+      "titleOriginal": "外務省、キューバの危険情報を「渡航中止勧告」に引き上げ…滞在邦人に出国検討など呼びかけ",
+      "summary": "외무성, 쿠바의 위험정보를 '도항중지권고'로 끌어올려… 체류방인에게 출국 검토 등 호소",
       "sourceName": "요미우리신문 (日 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52X1JsZlhXQzlrOU05S1Y0cVk5alRqSGduaW5yNkhVSFlsR2ZRQWxMOTVnbGFUNTlRbVl4UHA0NzgyN3FwVEVFa3V5VklSN1MyTUFtOXp0MmtnOFFrdVJ4OXphdE9PeENUS09WVg?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3aDlPY0NqSjFlRW1vWl9GWWw0T3h0VTNrZXJ0Mzl3MzF1d241LUFJcDA3OC16eW85NUdFNlAxUE1fQnJMRk1lUEFOVkdKVUE3X2dsLXBjdGI4bFRXdVlsWGpCWEZDUQ?oc=5"
     },
     {
       "region": "th",
       "flag": "🇹🇭",
       "regionLabel": "태국",
       "category": "태국 · 주요",
-      "date": "2026-12-28",
-      "title": "방콕 포스트.",
-      "titleOriginal": "- Bangkok Post",
-      "summary": "방콕 포스트.",
+      "date": "2026-12-30",
+      "title": "스릴 넘치는 스프린트, 스파이크, 눈부신 스윙으로 가득한 한 해",
+      "titleOriginal": "A year of thrilling sprints, spikes and stellar swings",
+      "summary": "방콕 포스트",
       "sourceName": "Bangkok Post (泰 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGcHdjY1NyODJYMlpfakJORTRSM0ZuMG10eWhTVzRLelhiMVhvQzl2V05oNzdSa0dqZ3UySGhDVDhxZFpoOUxLU09qYngzOHlEYmc?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdzItREtUUFB6dExtM3Z0T3Z2V21pb0JGeUZoTGhTNG13dk5nd2F4U3htLXJEWnF4VWlOeWJoME9mWHZRSGQxODEzekNkV2FMVUZqNkpJU3VEdFR6TGtCZUxzSTBzYU4tRm4wRUJwN19yYW9pNm5KYVN3NDQ1WkttQkQ2ejQwWXhnV0VTc1NwYkNyVkxRM1lRWTJLNFk?oc=5"
     },
     {
       "region": "th",
       "flag": "🇹🇭",
       "regionLabel": "태국",
       "category": "태국 · 주요",
-      "date": "2026-12-28",
-      "title": "'축하하고 감사드립니다': 미국 공습에 대한 마이애미 쿠바인들의 반응",
-      "titleOriginal": "'Congratulations and thank you': Cubans in Miami react to US strikes",
-      "summary": "방콕 포스트.",
+      "date": "2026-12-30",
+      "title": "젤렌스키, 러시아가 휴전 전 대규모 공격을 계획하고 있다고 경고",
+      "titleOriginal": "Zelensky warns Russia planning massive pre-ceasefire attack",
+      "summary": "방콕 포스트",
       "sourceName": "Bangkok Post (泰 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVZNemw5dUVtYTJ5OEZHZEdhWktyWmxDTUdWajFJZkU3ZTVKb193WXhZWnRjNzdSWkIyZlRSY3F4U01HNnBsZk5JMVRHeF9sM2JKU1o0TksyY1g4X2I4aGFJWVpoQ250VlZoc01DRXotYmZ1V1ZLWHVQTFVOWklueThTOHpoeEpCLTY4NzBUaE4xU0E0S3pFdjRDVFgtam15NWdod19HSlVPWm8?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSnd1amhEZTRfaTlaUFJCWTBjYjlGZkptS0NKaHRtem9Cb3RFNXBmUHY5Rl8xMFpIMzJpX3FmQ19YSkVkT1pGUDRkNDNuLWZPUlB3Q2pET3lpbW9RanF5c0Z4ZGhRcXZtRnJRMTRhWHhEUGVVckpXSjh0ZzdtVFZwMGRadHpQS0MwU21JcVRYYVlzYlRubVRIMG81dFdYYTFCU3c?oc=5"
     },
     {
       "region": "th",
       "flag": "🇹🇭",
       "regionLabel": "태국",
       "category": "태국 · 주요",
-      "date": "2026-12-28",
-      "title": "대법원, 투표 조작 사건으로 상원의원 25명 직무 정지",
-      "titleOriginal": "Supreme Court suspends 25 senators in vote-manipulation case",
-      "summary": "방콕 포스트.",
+      "date": "2026-12-30",
+      "title": "머스크, 저커버그, 알트만, 미 의회 AI 청문회에 출석",
+      "titleOriginal": "Musk, Zuckerberg, Altman to face US Congress AI hearing",
+      "summary": "방콕 포스트",
       "sourceName": "Bangkok Post (泰 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZndIb1h0dUxhYVJCcktUcGx6ajJpNHR0dWtGNWJ5NUFfLVkzbXVsd3R6U2tDU1dTa0wzMU02cG9RMG80TEtQdVhybUpYQVc3bm05TGNGeEJkajdPdk9QV2lfVjdaTEJnVWZfOHBEbjI5MDNPbjZ5SFFhLVpwTV9QeEdjZFhScENuS3Z1NE8wbG13ZG1DaWRnVk9ZY3pXNktDWFZUdFFQNXVMU0VaZFd5bndicw?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMDUxNmp2S0FJY2x4UTJJVTZXYlZfYTNxbk5kV1lTZS1sLUJDYTFFRjNLUDM2Tkx5YXVweUtwWkk1em1KdzZ1TnRwRFV5N240X0x5Z1ZKV2Y4YXV2bFUzVjJuaWlMQXdOV0FkM2JNZDlIODNyVkpwSEJrNG1oS1FyeU5nMUdVSDlZRXpNdjhqS3VEQ3BtajNmZzBMcw?oc=5"
     },
     {
       "region": "th",
       "flag": "🇹🇭",
       "regionLabel": "태국",
       "category": "태국 · 사회",
-      "date": "2026-12-29",
-      "title": "AI가 허위 정보를 생성하고 유포하는 도구가 되고 있습니다.",
-      "titleOriginal": "AI Is Becoming a Tool for Creating and Spreading Disinformation",
+      "date": "2026-12-30",
+      "title": "1979년 특허법에 관한 모든 뉴스",
+      "titleOriginal": "Patent Act of 1979 all news related to",
       "summary": "국가 태국",
       "sourceName": "Nation Thailand (泰 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xM29EVnltVGx6d1JlZElvc0NNbFZnbEg5ajhnT3pNcldWYl92SFdCX25KTXBHTUIxUGhJWFBJTThMM2lqX3NQTzZBdklXNzd5Z0lGZHN2SkNYaXRrRnNxZG1ORnBscG8?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZQUU3eWt2eTE1U0hhZEhkT2VxcTlQREVyOWlTazJER29pbnFrUHhVQ3JoT01odWJGRnlGUFdHaWdWR1dVSlJxWkxYN2pzNW84UW9UYzJrMWx4dFBJTG9pX2t6S2tYQU12YzFGZA?oc=5"
     },
     {
       "region": "th",
       "flag": "🇹🇭",
       "regionLabel": "태국",
       "category": "태국 · 사회",
-      "date": "2026-12-28",
-      "title": "대법원 선거사건부 모든 관련 뉴스",
-      "titleOriginal": "Supreme Court’s Election Cases Division all news related to",
+      "date": "2026-12-30",
+      "title": "일본 비즈니스 여행객과 관련된 모든 뉴스",
+      "titleOriginal": "Japanese business travellers all news related to",
       "summary": "국가 태국",
       "sourceName": "Nation Thailand (泰 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOF9PMldMSzgxbWJDdWpzNnpqd1hhZU5XM1hsRFRxNXBTeG1zS2JGZ3dTXzNSYm14ek5fYW9DaExNOWo5MG0tcHNXWmJIQ0Ixcnh0NV85ckswWTVQMW9DNUlvc1VnRDFlS2FFTTlVS0F3ZHlPTmVJc0ZRdFA3OXZSSnZpNUZnckNjd0RCVmZCclVLdDBNTkE?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1waWdPejRSZldqVmN5eElNQVNkTzdmeE5IaUhDTzVZb05iNnlaUkp2bHpnaHpQdkJZQVRjOHJsYlN0aS0tVWpOVVhZaTN4SEp4RGVzN25oOHBPM3piZmVRdnZxUi1MSUVwREc4SjlHbkxoRUh4MUtR?oc=5"
     },
     {
       "region": "cn",
       "flag": "🇨🇳",
       "regionLabel": "중국",
       "category": "중국 · 종합",
-      "date": "2026-12-29",
-      "title": "하나의 시장, 두 가지 선택: 중국 관광객이 일본보다 한국을 선택하는 이유",
-      "titleOriginal": "One market, two choices: Why Chinese tourists are choosing South Korea over Japan",
-      "summary": "글로벌 타임스",
+      "date": "2026-12-30",
+      "title": "중국 경찰, 은행-기업 결제 링크를 겨냥한 AI 기반 공격 경고",
+      "titleOriginal": "Chinese police warn of AI-driven attacks targeting bank-enterprise payment links",
+      "summary": "글로벌타임스",
       "sourceName": "Global Times (中 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oWUJJcjJfSlFqdTZNZ1J3YWQ0RmtGOGh6UnhzSDBsVkVZNFYtbXQ1TkMzZGpoZDN2al9uc0RfSlBfTGtJbzRpM09RZ2gzc25zaFgyU0pKR25yNXVCdEdEOFNR?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fMzlSRkYzTUxNaUlhOERDT2xEQ0RSZzEtZVV6VnhEbHBNbmUtcWdtWGFrd0Z2S3JoTTNiSzI4d2JYQkZ4VFlKbC1VVXNxWUpVLVVKcTdXeGJZV21JdEhlNmNR?oc=5"
     },
     {
       "region": "cn",
       "flag": "🇨🇳",
       "regionLabel": "중국",
       "category": "중국 · 종합",
-      "date": "2026-12-29",
-      "title": "인지력으로서의 중국, 그리고 '새로운 중국의 분위기'가 전 세계 사람들의 마음을 사로잡을 수 있는 이유",
-      "titleOriginal": "China as a force of perception and why the ‘new China vibe’ could win hearts globally",
-      "summary": "글로벌 타임스",
+      "date": "2026-12-30",
+      "title": "쿠바에 대한 미국의 공격은 국제적 비난을 불러일으켰다. 쿠바 대사, 미국의 군사 행동에 대한 중국의 지원에 감사",
+      "titleOriginal": "US strikes against Cuba draw mounting international condemnation; Cuban ambassador thanks China for support amid Washington’s military action",
+      "summary": "글로벌타임스",
       "sourceName": "Global Times (中 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51UmRkRExiTGdFUEpmTjhOTVRYUVN5am51WkU5SGpLRnNFbHB4RHFBRUJ0cWQwTTNTNmxnT09zejdDdElPZW81bl9qSWxiYURYT3U1NGNQdmZEWFI1ZlBYcWd3?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCeWJXanN4WmFGWkhKZU9zaFFtNE9nWVY2cnRjcmxFU3kwNGo3azBROXZic1FQckFGWmNqY1pZWmlKaXhsVUwxTUhRVzFGWXF5aWNMbkJIaGV6S3YzUVZ2Sk9n?oc=5"
     },
     {
       "region": "cn",
       "flag": "🇨🇳",
       "regionLabel": "중국",
       "category": "중국 · 종합",
-      "date": "2026-12-29",
-      "title": "바다 신기루",
-      "titleOriginal": "Sea mirage",
-      "summary": "글로벌 타임스",
+      "date": "2026-12-30",
+      "title": "심해 훈련 Hai Niu III가 세계 기록을 세웠습니다.",
+      "titleOriginal": "Deep-sea drill Hai Niu III sets world record",
+      "summary": "글로벌타임스",
       "sourceName": "Global Times (中 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCR01GVUhmVDBHZEZDX2FCSlNtaEJRLUR3MFN6ZEZtRHRLd2RhaDkyQkhIX1NoVDYzaXgwVjFybHRFbS03MTBNOEE2WkV3dUNzQWE5ZjZxdTdmXzczbGhleEhR?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RLXd4T0xhcVNSNGlFUFQwdUM4dUxtengtemd2VmxVMDRYLVFRMDRvaFhNak1HblBNNEJIaVdxU2ZuQUFXaDBrbV9iVW1MM1FyUHVFZUNMWWFncFNSWW4wSm9R?oc=5"
     },
     {
       "region": "cn",
       "flag": "🇨🇳",
       "regionLabel": "중국",
       "category": "중국 · 사회",
-      "date": "2026-12-29",
-      "title": "유엔 사무총장, 쿠바에 대한 미국의 군사 공격을 규탄",
-      "titleOriginal": "UN chief condemns US military strikes on Cuba",
-      "summary": "유엔 사무총장, 쿠바에 대한 미국의 군사 공격을 규탄",
+      "date": "2026-12-30",
+      "title": "베이징은 성장과 외교의 평화를 바라봅니다",
+      "titleOriginal": "Beijing eyes growth, peace in diplomacy",
+      "summary": "베이징은 성장과 외교의 평화를 바라봅니다",
       "sourceName": "China Daily (中 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50RGRGbUpFV2RKQ2ZQQmt2Zk1PQmpkZDU2MWlkYVUyRnhPNnFESDd2M1V5N094bXhROGROQVVVeXZFUGwwUjNCWFhWQmMwYjduUTJNb3FHSVJONFNYWmduYVkwWFd0cmg4QmV4SmYybGN5dnRoeUcxNHJkakMwdw?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PQWpmWTlqSVZGRnRwVFFtSFVkc2hLTFlxMUhveVAzX2g1S3YxTE9yNTJLRFVNcmlnNlpOaHkzWkZMRWlJUHZsRUV5SEY0RE9fMmhpT25vaG1SZ1pJMi0tSzQ2TXhJZWJMOUE1S0ZrZm9FVkJwQk9UVVQ0S0RqZw?oc=5"
     },
     {
       "region": "cn",
       "flag": "🇨🇳",
       "regionLabel": "중국",
       "category": "중국 · 사회",
-      "date": "2026-12-28",
-      "title": "AI는 제3자 결제 회사에 대한 사이버 공격을 용이하게 합니다.",
-      "titleOriginal": "AI facilitates cyberattacks on third-party payment companies",
-      "summary": "AI는 제3자 결제 회사에 대한 사이버 공격을 용이하게 합니다.",
+      "date": "2026-12-30",
+      "title": "유엔 안전보장이사회, 쿠바 상황 긴급회의 개최",
+      "titleOriginal": "UN security council holds emergency meeting on situation in Cuba",
+      "summary": "유엔 안전보장이사회, 쿠바 상황 긴급회의 개최",
       "sourceName": "China Daily (中 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ndnoyMlhUcUpFLWJIblFyVUxsdnpSXzZJbGItbG5pbDdYUW1vV2pFcTZUazY4bFl4S0FBMFpVb0lHaU5mSU9IZGp0Mk1DUWg5ME9PbmVKVExIZnVVZWFTQmU3bFZJUmhNMVNfNlNTQ3pDR25pWTRxWEYwLTRjZw?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4TGlPSEV3cXdxYlBfUkRjblhZa3h1NzZtWTFXVEMyNzhPV2txVGpDemdJY1oyNFIyeFpyZlh5V0xSaWlfWWRyQkU4bnFtM01SRFZhNHNUdFdxbzNHS1dKQW1seGU3NkpJUWI5WTdtNEJILWRDZGhOQXJZeEpYZw?oc=5"
     },
     {
       "region": "jo",
       "flag": "🇯🇴",
       "regionLabel": "요르단",
       "category": "중동 · 주요",
-      "date": "2026-12-29",
-      "title": "이란, 미국으로부터 직접 회담에 관한 '메시지'를 받았다고 밝혀",
-      "titleOriginal": "Iran says received 'message' from US on direct talks",
-      "summary": "조던 타임스(Jordan Times)",
+      "date": "2026-12-30",
+      "title": "총리, 감사국의 연례 보고서를 받고 지속적인 지원 확인",
+      "titleOriginal": "Prime Minister receives Audit Bureau’s annual report, affirms continued support",
+      "summary": "요르단 타임즈",
       "sourceName": "Jordan Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOENlVUhwdkk0S2RoRDZvVHg2cERPbXVpYzRsdVUwSGhvMEFqWjFfTTJ1TDZDV2ZtRmg1cUt1WVlrbHdfSVNYekUzeU1PbjgzSXpfaDZFUm9SNTRnYmdPME1EWi1BOF9xRGRzUHQ4YUFDYi1SRlBLb0VGWFh2MktlZ1hvc2RiU2lTWWpyZWVIWQ?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN3lFek9XSFJmazZWaXRTN1ZtNEF3blZGTVZ6RndaejlQOERNcDRoNHV0ZFdZUXpLVDRsSDgtR3pIbjA3U21ZeHdnREdYNnVCM212VGhYOUZ1aEk3U2VqYnRSZmtPT1dEM3JkTE0wanpDNEE5cklBc0FuSEpiazlWY2VvOWxIcjBTR0lpdkJXTUpieTFXVWZITEhVN0JWUlRRWVdDbTBfZ0tJMzk3N1lidHd3?oc=5"
     },
     {
       "region": "jo",
       "flag": "🇯🇴",
       "regionLabel": "요르단",
       "category": "중동 · 주요",
-      "date": "2026-12-28",
-      "title": "미국, 쿠바에 '정밀' 타격 가해: 트럼프",
-      "titleOriginal": "US launches 'precision' strike against Cuba: Trump",
-      "summary": "조던 타임스(Jordan Times)",
+      "date": "2026-12-30",
+      "title": "상원은 하원에서 언급된 개정된 사회보장법을 통과시켰습니다.",
+      "titleOriginal": "Senate passes amended Social Security Law as referred from Lower House",
+      "summary": "요르단 타임즈",
       "sourceName": "Jordan Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSTRYQmpnSXpZTUZHQ0lyUko3OUJrdXpna1h2N1IxNU1NaHNUejVhdVJpUTlFSUNrNzM5dTMwS2RpNnRnSkYwQTN3ZGVkd0NSTXd4RU5sbHFVSENZMkZQYjdGTkI0U01TNGIwVHpEZ0pwRC1KNWw2OTJ0UE5uOUstSFc0M2tZVUJIRHc?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRDFrc2p2a052SXVPOU1ScWs3WmtGM1VONDZJRXB1ZFRNMnNNbEhqWUtXcFQwbjNJSFdhSmhWeGdRUHFCaWNOZ3VZdEZjZGZvNHFXVnJyWDNlTER1akpFdDVPTnd2VW1iQ0dadnEtZzNKd1hFRmVkcDVUY2NZS29UcDRpR1ExcWVRei1ydm5iNHRianZ3RWlkcDFYQ1FOcnBuY1hwRm0zaHE?oc=5"
     },
     {
       "region": "jo",
       "flag": "🇯🇴",
       "regionLabel": "요르단",
       "category": "중동 · 주요",
-      "date": "2026-12-28",
-      "title": "이스라엘 법원, 팔레스타인 활동가가 '즉각적인 위험'을 초래한다며 구금 유지 결정",
-      "titleOriginal": "Israel court says Palestinian activist poses 'immediate danger', upholds detention",
-      "summary": "조던 타임스(Jordan Times)",
+      "date": "2026-12-30",
+      "title": "PSD, 3명 사망 후 샤무사 가스 히터 사용에 대한 경고 갱신",
+      "titleOriginal": "PSD renews warning against use of Shamusa gas heaters after three deaths",
+      "summary": "요르단 타임즈",
       "sourceName": "Jordan Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX3BqLXFBRGFudGk2dWNQbG5scEY2RWxwU0tQMzVKNmxhS2dvTGd6dGc1S1hCWHBoUC13c3AtLWlFM0ZzSkVhUXA4eFdCQ0hYV2c4Y0p4cEhDazZucG9MWndDZ1hkS2cySGxVQlFqYVZNcUpaMGYydHIyc0tQU0hhaEJzYl9BUEdTenZGMzU0SUJLWDU1UXdiX2ZEQkZYN1hKOTNDY2czNDlicGp5U21iMV9hUXlaUQ?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONXhvYVR0OUd2UHh4Vk10eGxyRGxlbTBQVk5QNVhHMTlMYnN4Y0dnMi1vbTJaZWlKb0p0NTU2aXJINzBGZVRrQ1ZqVUNmMHR3NzBLYV8wb20xcFprd3dZQzlSdl83NnBELWl6bXl6eTR2clFuaDM3SkxVVmpzblJ4Y1Z3OWRmVk9HOXR0MmNTc1kwLVIyaUxnZE9Vdm9Ma3BLeHhKZFgzcHZiQUk?oc=5"
+    },
+    {
+      "region": "fr",
+      "flag": "🇫🇷",
+      "regionLabel": "프랑스",
+      "category": "프랑스 · 종합",
+      "date": "2026-12-30",
+      "title": "코르시카의 대도적이었던 조셉 멘코니(Joseph Menconi)가 칸에서 총에 맞아 사망했다.",
+      "titleOriginal": "Joseph Menconi, figure du grand banditisme en Corse, a été abattu à Cannes",
+      "summary": "코르시카의 대도적이었던 조셉 멘코니(Joseph Menconi)가 칸에서 총에 맞아 사망했다.",
+      "sourceName": "Le Monde (佛 현지)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORzJvZWlKSlRZbGtTSXpmRE1oakxKVFc2VDVpM1c2M29KM0VzSTZqMjlvODhpMHRnU3JsTUREa1E0N1dfVnRCSUFHOHV4NWEwUDExa0thbTBkemRod3VZcXV3TWZ2WXFNRDlBRXlqMWRIb3M5N1hEVmRPNlE1ZDQzTFFMejhMWWlqdnNMM3EycjFKYkNiMWZ3NUJGY1JGVnlYOTRRUEVFREFibWxJblBmeVE0YVlnQVpMRHNnWEpRVlo5V3BNWDRFZGRfanlTdkphdC1MYjlUWQ?oc=5"
+    },
+    {
+      "region": "fr",
+      "flag": "🇫🇷",
+      "regionLabel": "프랑스",
+      "category": "프랑스 · 종합",
+      "date": "2026-12-30",
+      "title": "2026년 독자들이 가장 좋아하는 영화",
+      "titleOriginal": "Les films préférés des lecteurs du « Monde » en 2026",
+      "summary": "2026년 독자들이 가장 좋아하는 영화",
+      "sourceName": "Le Monde (佛 현지)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZUJ1VExibnVxVlkzSHVNRmc4ZlhuOEViMUNyd3FVbHZCdWJDOGRXYmxobUxqOHRBYnRTcE12dUJSZDFMMUxnZDhNbXNFeENFdzRJZmw0QktWdUJPNmxyYUtBZnhtOTRxMC1BZl9QQzZRMlZiVHRaeGYyUTVqX1BfQUNGaDdYWVZUazhEdTV3UndlbGU5Yl9Gc21UbXZjWVAzd2R1Q0tvRGV4ejh5RUNtX1QyUVpfaHhwbGk5QXpGZDlDbzg?oc=5"
     },
     {
       "region": "fr",
@@ -632,35 +656,11 @@
       "regionLabel": "프랑스",
       "category": "프랑스 · 종합",
       "date": "2026-12-29",
-      "title": "핀란드에서 러시아 미사일 격추: 블라디미르 푸틴, 러시아의 '책임' 인정하고 기술적 오류 언급",
-      "titleOriginal": "Missile russe abattu en Finlande : Vladimir Poutine reconnaît la « responsabilité » de la Russie et évoque une erreur technique",
-      "summary": "핀란드에서 러시아 미사일 격추: 블라디미르 푸틴, 러시아의 '책임' 인정하고 기술적 오류 언급",
+      "title": "절차상 오류로 풀려난 마약밀매범 무에즈 카투르시(Mouez Kattoursi)가 체포영장을 신청했다.",
+      "titleOriginal": "Le narcotrafiquant Mouez Kattoursi, remis en liberté à la suite d’une erreur de procédure, est visé par un mandat d’arrêt",
+      "summary": "절차상 오류로 풀려난 마약밀매범 무에즈 카투르시(Mouez Kattoursi)가 체포영장을 신청했다.",
       "sourceName": "Le Monde (佛 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNd2gzQzM4ZnpPbzBCN21NeTB4WkQ2clJCaTM2bWpqREgzVW12V3o2cFVDNWVxNnFCWXowUkRnR2ZZR1NtT0EzWmNJUHMxcWtkbGs0LVJkQUVhMUhfZHBfT1E3VThFMzNBNjNiaE9ha3lRbWNPV0taakNkRjM1V3E1b255clAxYlRBSlR3NEIzSHc2VlNfQWl1N01FTFRCVkZiSEV3MFh6QUVsektXcTNUdXVVc0RrV0h6TVRRVG1SalRheC1xalB2Qmc5RkUwRVB4NjJaZ21TV19BTnltQ1pidWNMUnlDUEN5QmxIeFNNYnA3U3ltM2s1VjdEMVROd3VzeTRrT0dHYUlqMzcyZUpjX285Q0NvVEJPbG1GWWo2cDY?oc=5"
-    },
-    {
-      "region": "fr",
-      "flag": "🇫🇷",
-      "regionLabel": "프랑스",
-      "category": "프랑스 · 종합",
-      "date": "2026-12-29",
-      "title": "미국은 왜 쿠바를 공격하는가? 아바나에 대한 미국의 공습에 대해 알려진 사실",
-      "titleOriginal": "Pourquoi les Etats-Unis attaquent Cuba ? Ce que l’on sait des frappes américaines sur La Havane",
-      "summary": "미국은 왜 쿠바를 공격하는가? 아바나에 대한 미국의 공습에 대해 알려진 사실",
-      "sourceName": "Le Monde (佛 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYV9iV1p5dXliSEpSc19MbEUxcXdKdEE3TER4YW55NkJMWk0tRWRrTmxub0dqX204LVJ0VGwtWWJ5SUI5MnVJZWRmM1Z2YVFLNnVZLUIyRkRJQzY2RUp4VWVMUlpqY2tSUldzaUtHX0dOdXQwY0tnc2s4aEpGckFScGRjWk11WUFwSU91S00zaVItZHV2NFFJXzYxMnh1U2NrQ0lMM1pSRDE2cWZ0Z0xnMHA5dEtOeGlrSlBZbDdB?oc=5"
-    },
-    {
-      "region": "fr",
-      "flag": "🇫🇷",
-      "regionLabel": "프랑스",
-      "category": "프랑스 · 종합",
-      "date": "2026-12-28",
-      "title": "바덴뷔르템베르크에서 중국산 로봇이 독일 기계 산업을 공략하다",
-      "titleOriginal": "Dans le Bade-Wurtemberg, les robots chinois à l’assaut de la construction mécanique allemande",
-      "summary": "바덴뷔르템베르크에서 중국산 로봇이 독일 기계 산업을 공략하다",
-      "sourceName": "Le Monde (佛 현지)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRk9ZbmdvUTlJdFdRV2hnSGRVRkZ3MXRZWXRTZlZ2bXJ5ZENYM3lZV0h0aTREbUdFU1N5YWlYc0FLNVdSaWh5R2Z3bUVKaVhhUlNfd3dWVW82cy1TeFVSdlNDTTlJYTh2MlY3ejBYRUtLWlpSN0VYVFlydWdiSk5ZOFo4aWkyR3Q4ZmNPbHlKaVBvUndfeVQ2QUo1Q2xVLTFvQmdBQ3FTTGlrZVlXRmtSeXZ6TE1xUXBUYzI0YkF0OTRFcll6dnM0bzhRR281QUJ0QmJrbHlsdFVjU01uYlYtNjBrNWNXRm8xOExCWQ?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPVUFEa29DT2dqN3d0Wm5IbmdfNnJseDhGUER3a3JxZnZPWnNOenp3ZEo2anhsM0d1T3hRNG8xOXprOFlSbUxuRVV2a2hxWjduRUpwRDBPQm5RTmR5R2dqMnJucTFVYlpldFp2VGhpQVZhUmRUU0NEMEt0eVo0dTRiYjVWYTJ0TmZDaXBmQ01jNUpHOU5tR3JOM0pKQy1QeEdTYkNFTjRZU1BMbDV5VnVSb0pUZS04VnJZSlRGelVJTWNmZlM5QTZRNzdNam1BbE1wRDhHQXNRbHl0N0w1UUxKNy1XTWt4WXlNVWd6cnZPNzk2Z0JUN3M0WE5uajRYRjlwNnczWWpMRDExQ1MyT1RDRzlHOWlKTkppV3hDSjByRQ?oc=5"
     }
   ],
   "fxHistory10Y": {
@@ -783,8 +783,8 @@
         ],
         [
           "2026-12",
-          1333.8,
-          14.46
+          1338.6,
+          14.87
         ]
       ]
     },
@@ -907,8 +907,8 @@
         ],
         [
           "2026-12",
-          823.74,
-          -19.82
+          823.38,
+          -19.86
         ]
       ]
     },
@@ -1031,8 +1031,8 @@
         ],
         [
           "2026-12",
-          199.5,
-          18.17
+          200.04,
+          18.49
         ]
       ]
     },
@@ -1160,8 +1160,8 @@
         ],
         [
           "2026-12",
-          39.23,
-          19.82
+          39.31,
+          20.07
         ]
       ]
     }
@@ -1233,15 +1233,23 @@
       "takeaway": "태국 여행·교역 시 바트화가 10년 전보다 약 20% 비싸졌고, 기준금리 1.00% 동결 속 에너지·수입물가 흐름이 중요합니다."
     }
   ],
-  "fxUpdatedAt": "2026-12-29 06:30 KST",
+  "fxUpdatedAt": "2026-12-30 06:31 KST",
   "dailyTerms": [
     {
-      "id": "t_carry",
-      "category": "통화정책 · 일본",
-      "title": "엔 캐리 트레이드",
-      "sub": "싼 이자로 엔화를 빌려 해외에 투자하는 전략",
-      "meaning": "금리가 낮은 일본에서 엔화를 빌려 금리가 높은 미국·신흥국 자산에 투자하는 거래 기법입니다.",
-      "example": "일본은행이 금리를 올리면 빌린 엔화를 갚으려는 자금이 이동해 글로벌 증시가 출렁일 수 있습니다."
+      "id": "t_ccsi",
+      "category": "심리지표 · 한국",
+      "title": "소비자심리지수 (CCSI)",
+      "sub": "100을 기준으로 보는 소비자들의 체감 경기",
+      "meaning": "소비자들이 현재와 앞으로의 경기를 낙관하는지 비관하는지 수치화한 지표로, 100 이상이면 낙관입니다.",
+      "example": "CCSI가 102.0이면 장기 평균보다는 소폭 낙관적이지만 하락세라면 소비 위축 신호로 읽습니다."
+    },
+    {
+      "id": "t_rec",
+      "category": "거시 · 경기",
+      "title": "경기 침체 (Recession)",
+      "sub": "생산·소비·고용이 광범위하게 위축",
+      "meaning": "통상 2개 분기 연속 실질 GDP가 감소하거나 고용·소비가 동반 급감하는 국면을 가리킵니다.",
+      "example": "고금리 여파가 기업 투자와 가계 소비를 동시에 꺾으면 경기 침체 우려가 커집니다."
     },
     {
       "id": "t_capex",
@@ -1250,31 +1258,34 @@
       "sub": "기업이 미래 성장을 위해 공장·장비에 쓰는 돈",
       "meaning": "데이터센터·반도체 공장·기계 등 장기 자산을 늘리기 위해 지출하는 자본적 지출입니다.",
       "example": "AI 데이터센터 CAPEX가 급증하면 메모리 반도체 수요와 관련 수출이 크게 늘어납니다."
-    },
-    {
-      "id": "t_lpr",
-      "category": "통화정책 · 중국",
-      "title": "대출우대금리 (LPR)",
-      "sub": "중국의 사실상 기준금리",
-      "meaning": "중국 주요 은행이 우량 고객에게 적용하는 금리를 집계한 것으로, 1년물은 일반대출·5년물은 주택담보대출 기준입니다.",
-      "example": "중국이 LPR을 동결하면 내수 부양보다 환율·자본유출 방어를 중시했다는 신호로 해석됩니다."
     }
   ],
   "dailyQuiz": [
     {
-      "id": "q_carry",
-      "question": "1. 일본은행이 기준금리를 올릴 때 '엔 캐리 트레이드 청산'이 일어나는 이유는?",
+      "id": "q_ccsi",
+      "question": "1. 소비자심리지수(CCSI)가 100을 밑돌고 있다면 어떤 뜻인가요?",
       "options": [
-        "엔화 조달 비용이 올라 수익성이 낮아지기 때문",
-        "미국 금리가 마이너스가 되기 때문",
-        "일본 주식 거래가 중단되기 때문"
+        "소비가 장기 평균보다 과열 상태다",
+        "소비자들의 체감 경기가 비관적이다",
+        "환율이 하락하고 있다"
+      ],
+      "answer": 1,
+      "explain": "CCSI는 100이 장기 평균 기준선이며 100 미만이면 비관적 심리가 우세합니다."
+    },
+    {
+      "id": "q_rec",
+      "question": "2. 일반적으로 '기술적 경기 침체'를 가르는 간편 기준은?",
+      "options": [
+        "2개 분기 연속 실질 GDP 마이너스 성장",
+        "코스피가 하루 1% 하락",
+        "환율이 10원 상승"
       ],
       "answer": 0,
-      "explain": "엔화 금리가 오르면 싼 이자로 빌려 투자하던 매력이 줄어 해외 자산을 팔고 엔화를 갚게 됩니다."
+      "explain": "통상 2분기 연속 실질 GDP가 전기 대비 감소하면 기술적 침체로 부릅니다."
     },
     {
       "id": "q_capex",
-      "question": "2. 기업이 공장 증설이나 AI 서버 구매에 쓰는 장기 투자를 일컫는 약어는?",
+      "question": "3. 기업이 공장 증설이나 AI 서버 구매에 쓰는 장기 투자를 일컫는 약어는?",
       "options": [
         "CAPEX",
         "CPI",
@@ -1282,19 +1293,8 @@
       ],
       "answer": 0,
       "explain": "CAPEX는 Capital Expenditure(자본적 지출)의 약자입니다."
-    },
-    {
-      "id": "q_lpr",
-      "question": "3. 중국에서 주택담보대출 금리의 기준으로 주로 쓰이는 LPR 만기는?",
-      "options": [
-        "3개월물",
-        "1년물",
-        "5년물"
-      ],
-      "answer": 2,
-      "explain": "1년물은 기업·일반 가계대출, 5년물은 주택담보대출의 핵심 기준금리 역할을 합니다."
     }
   ],
-  "termsUpdatedAt": "2026-12-29",
+  "termsUpdatedAt": "2026-12-30",
   "fxSource": "open.er-api.com"
 }
